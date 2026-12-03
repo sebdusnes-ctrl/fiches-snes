@@ -1,7 +1,7 @@
 {
  "source": "https://lille.snes.edu/Stages-SNES-FSU-2026-2027.html",
  "inscription": "https://adherent.snes.edu/Public/indexStages.php?Aca=15",
- "verifie_le": "2026-12-01 23:59",
+ "verifie_le": "2026-12-03 05:09",
  "stages": [
   {
    "id": "stage-college",
@@ -49,6 +49,21 @@
    "modifie_le": "2026-11-26"
   },
   {
+   "id": "stage-trmd-lycee",
+   "titre": "Stage TRMD Lycée",
+   "date": "2027-01-19",
+   "date_initiale": null,
+   "horaires": "9h-16h30",
+   "lieu": "LENS · Lieu à confirmer",
+   "lieu_barre": "",
+   "reporte": false,
+   "programme": null,
+   "cloture": "2027-01-14",
+   "inscriptions_closes": false,
+   "sans_autorisation": false,
+   "modifie_le": "2026-12-03"
+  },
+  {
    "id": "stage-trmd-college-62",
    "titre": "STAGE TRMD COLLÈGE 62",
    "date": "2027-01-21",
@@ -62,6 +77,21 @@
    "inscriptions_closes": false,
    "sans_autorisation": false,
    "modifie_le": "2026-11-29"
+  },
+  {
+   "id": "stage-dhg-trmd-colleges-59",
+   "titre": "Stage DHG / TRMD collèges 59",
+   "date": "2027-01-25",
+   "date_initiale": null,
+   "horaires": "9h-16h30",
+   "lieu": "LILLE · Lieu à confirmer",
+   "lieu_barre": "",
+   "reporte": false,
+   "programme": null,
+   "cloture": "2027-01-21",
+   "inscriptions_closes": false,
+   "sans_autorisation": false,
+   "modifie_le": "2026-12-03"
   },
   {
    "id": "reunion-speciale-tzr",
@@ -309,10 +339,6 @@
  "plan": "https://lille.snes.edu/IMG/pdf/stages_26-27_maj.pdf",
  "prevus": [
   {
-   "titre": "DHG/TRMD collèges 59",
-   "mois": "2027-01"
-  },
-  {
    "titre": "Mutations Intra 59",
    "mois": "2027-03"
   },
@@ -334,6 +360,20 @@
   }
  ],
  "journal": [
+  {
+   "jour": "2026-12-03",
+   "id": "stage-trmd-lycee",
+   "type": "nouveau",
+   "stage": "Stage TRMD Lycée",
+   "changement": "nouveau stage publié"
+  },
+  {
+   "jour": "2026-12-03",
+   "id": "stage-dhg-trmd-colleges-59",
+   "type": "nouveau",
+   "stage": "Stage DHG / TRMD collèges 59",
+   "changement": "nouveau stage publié"
+  },
   {
    "jour": "2026-11-29",
    "id": "stage-trmd-college-62",
