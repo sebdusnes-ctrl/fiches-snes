@@ -1,7 +1,7 @@
 {
  "source": "https://lille.snes.edu/Stages-SNES-FSU-2026-2027.html",
  "inscription": "https://adherent.snes.edu/Public/indexStages.php?Aca=15",
- "verifie_le": "2026-12-03 05:09",
+ "verifie_le": "2026-12-04 06:29",
  "stages": [
   {
    "id": "stage-college",
@@ -57,7 +57,7 @@
    "lieu": "LENS · Lieu à confirmer",
    "lieu_barre": "",
    "reporte": false,
-   "programme": null,
+   "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_lycee-5.pdf",
    "cloture": "2027-01-14",
    "inscriptions_closes": false,
    "sans_autorisation": false,
@@ -72,7 +72,7 @@
    "lieu": "LENS · Lieu à confirmer",
    "lieu_barre": "",
    "reporte": false,
-   "programme": null,
+   "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_62-2.pdf",
    "cloture": "2027-01-17",
    "inscriptions_closes": false,
    "sans_autorisation": false,
@@ -87,7 +87,7 @@
    "lieu": "LILLE · Lieu à confirmer",
    "lieu_barre": "",
    "reporte": false,
-   "programme": null,
+   "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_59-2.pdf",
    "cloture": "2027-01-21",
    "inscriptions_closes": false,
    "sans_autorisation": false,
