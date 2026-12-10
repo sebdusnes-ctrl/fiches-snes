@@ -1,7 +1,7 @@
 {
  "source": "https://lille.snes.edu/Stages-SNES-FSU-2026-2027.html",
  "inscription": "https://adherent.snes.edu/Public/indexStages.php?Aca=15",
- "verifie_le": "2026-12-09 19:17",
+ "verifie_le": "2026-12-10 21:02",
  "stages": [
   {
    "id": "stage-college",
@@ -77,6 +77,21 @@
    "inscriptions_closes": false,
    "sans_autorisation": false,
    "modifie_le": "2026-11-29"
+  },
+  {
+   "id": "stage-trmd-college-lycee-cote-d-opale",
+   "titre": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "date": "2027-01-22",
+   "date_initiale": null,
+   "horaires": "9h-16h30",
+   "lieu": "MONTREUIL",
+   "lieu_barre": "",
+   "reporte": false,
+   "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_lyc_montreuil.pdf",
+   "cloture": "2027-01-18",
+   "inscriptions_closes": false,
+   "sans_autorisation": false,
+   "modifie_le": "2026-12-10"
   },
   {
    "id": "stage-dhg-trmd-colleges-59",
@@ -360,6 +375,13 @@
   }
  ],
  "journal": [
+  {
+   "jour": "2026-12-10",
+   "id": "stage-trmd-college-lycee-cote-d-opale",
+   "type": "nouveau",
+   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "changement": "nouveau stage publié"
+  },
   {
    "jour": "2026-12-03",
    "id": "stage-trmd-lycee",
