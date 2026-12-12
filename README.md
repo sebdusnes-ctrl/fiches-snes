@@ -89,6 +89,13 @@ reconstruit, puis le workflow échoue : GitHub envoie un courriel d'alerte.
 
 Le robot faisant des commits, **toujours `git pull --rebase` avant de pousser** ses propres modifications.
 
+## Veille des fiches (`contenu/veille.json`, chaque matin)
+
+`python outils/veille.py` (lancé par le relevé quotidien) relit les sources de `config.yaml` (sauf Légifrance et le BO,
+qui refusent les robots) et signale celles dont le texte a changé ou qui sont mortes, avec les fiches qui les citent ;
+il rapproche aussi les nouveaux articles de snes.edu et lille.snes.edu des fiches, et liste les fiches non modifiées
+depuis un an. Le résultat s'affiche dans la page « Veille des fiches » du portail SNES.
+
 ## Liste de diffusion (HIS, stages)
 
 Page `inscription.html` (facultative), feuille Google et envois Gmail : installation et usage dans
