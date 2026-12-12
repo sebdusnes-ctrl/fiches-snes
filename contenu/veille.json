@@ -1,0 +1,3169 @@
+{
+ "verifie_le": "2026-12-12 17:50",
+ "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
+ "sources": {
+  "abecedaire": {
+   "titre": "Abécédaire rentrée 2026",
+   "url": "https://www.snes.edu/",
+   "fiches": [
+    {
+     "id": "maxima-de-service",
+     "titre": "Combien d’heures dois-je faire ?"
+    },
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    },
+    {
+     "id": "etat-vs-emploi-du-temps",
+     "titre": "État VS et emploi du temps"
+    },
+    {
+     "id": "pacte-remplacements",
+     "titre": "Pacte et remplacements de courte durée"
+    },
+    {
+     "id": "autorisations-absence",
+     "titre": "Enfant malade, PMA : les autorisations d’absence"
+    },
+    {
+     "id": "arret-maladie",
+     "titre": "Arrêt maladie et temps partiel thérapeutique"
+    },
+    {
+     "id": "naissance-adoption",
+     "titre": "Naissance et adoption : vos congés"
+    },
+    {
+     "id": "bulletin-de-paie",
+     "titre": "Ma paie : bulletin, retards, erreurs"
+    },
+    {
+     "id": "isoe-professeur-principal",
+     "titre": "ISOE et professeur·e principal·e"
+    },
+    {
+     "id": "rep-rep-plus",
+     "titre": "Exercer en REP ou en REP+"
+    },
+    {
+     "id": "frais-de-deplacement",
+     "titre": "Frais de déplacement et trajets domicile-travail"
+    },
+    {
+     "id": "rendez-vous-de-carriere",
+     "titre": "Les rendez-vous de carrière"
+    },
+    {
+     "id": "promotions-de-grade",
+     "titre": "Échelons, hors-classe, classe exceptionnelle"
+    },
+    {
+     "id": "conseil-de-classe",
+     "titre": "Conseils de classe : participation n’est pas présence"
+    },
+    {
+     "id": "conseil-pedagogique",
+     "titre": "Conseil pédagogique"
+    },
+    {
+     "id": "organisation-pedagogique",
+     "titre": "Groupes de besoins, soutien, AP : c’est le CA qui décide"
+    },
+    {
+     "id": "devoirs-faits",
+     "titre": "Devoirs faits"
+    },
+    {
+     "id": "cahier-de-textes-pronote",
+     "titre": "Cahier de textes, Pronote : vos obligations"
+    },
+    {
+     "id": "sorties-et-voyages",
+     "titre": "Sorties et voyages scolaires"
+    },
+    {
+     "id": "registre-sst",
+     "titre": "Le registre santé et sécurité au travail (RSST)"
+    },
+    {
+     "id": "protection-fonctionnelle",
+     "titre": "Agressé·e, menacé·e, diffamé·e : la protection fonctionnelle"
+    },
+    {
+     "id": "canicule",
+     "titre": "Canicule : que faire ?"
+    },
+    {
+     "id": "heure-information-syndicale",
+     "titre": "L’heure d’information syndicale (HIS)"
+    },
+    {
+     "id": "pai-pps",
+     "titre": "PAI et PPS : quelles différences ?"
+    },
+    {
+     "id": "aed-contrat",
+     "titre": "AED : contrat, temps de travail, rémunération"
+    },
+    {
+     "id": "aesh-contrat",
+     "titre": "AESH : contrat, salaire, mutuelle"
+    },
+    {
+     "id": "aesh-emploi-du-temps",
+     "titre": "AESH : emploi du temps et temps de travail"
+    },
+    {
+     "id": "aesh-missions",
+     "titre": "AESH : vos missions et leurs limites"
+    }
+   ],
+   "phrases": [
+    "02cdfaaefc",
+    "05b513df36",
+    "096808a2db",
+    "0ec148374b",
+    "22a052fca1",
+    "29540ed328",
+    "42d6a4b6ba",
+    "6038600016",
+    "623177c4a4",
+    "661ed8ec3e",
+    "721a1bac92",
+    "7642731f6a",
+    "7b907dffa2",
+    "8042b0a16d",
+    "89e8e637c6",
+    "8e9bb039a7",
+    "9a5d4b6105",
+    "a0994566ba",
+    "c8298f2145",
+    "cae12eeca6",
+    "d626637131",
+    "db8ee4bf8c",
+    "e79cc2535e",
+    "eae7031334",
+    "ed29950d23",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "memo_tzr": {
+   "titre": "Mémo TZR 2024-2025",
+   "url": "https://r.snes.edu/MemoTZR2425",
+   "fiches": [
+    {
+     "id": "rendez-vous-de-carriere",
+     "titre": "Les rendez-vous de carrière"
+    },
+    {
+     "id": "tzr-affectation",
+     "titre": "TZR : affectation et suppléances"
+    },
+    {
+     "id": "tzr-indemnites",
+     "titre": "TZR : ISSR et frais de déplacement"
+    }
+   ],
+   "phrases": [
+    "047632e0ff",
+    "51505d5451",
+    "7ee7deda14",
+    "8a5d9499f0",
+    "8f932d6f0d",
+    "a38dc039da",
+    "bac2f40744",
+    "dd6fecf994"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "redirigée",
+   "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
+   "instable": false
+  },
+  "agir_ca": {
+   "titre": "Courrier de l’établissement n° 2 : Conseil d’administration",
+   "url": "https://www.snes.edu/article/ca-faire-vivre-la-democratie/",
+   "fiches": [
+    {
+     "id": "sorties-et-voyages",
+     "titre": "Sorties et voyages scolaires"
+    },
+    {
+     "id": "manuels-numerique",
+     "titre": "Manuels et outils numériques : qui choisit ?"
+    },
+    {
+     "id": "ca-ce-qu-il-decide",
+     "titre": "Le CA : ce qu’il décide, ce qu’il ne décide pas"
+    },
+    {
+     "id": "ca-fonctionnement",
+     "titre": "Faire vivre le CA : convocation, quorum, votes, procès-verbal"
+    },
+    {
+     "id": "commission-permanente",
+     "titre": "Commission permanente : la faire exister"
+    },
+    {
+     "id": "dhg-repartition",
+     "titre": "DHG : la répartition des heures se vote en CA"
+    },
+    {
+     "id": "imp-en-ca",
+     "titre": "IMP et décharges : ce que vote le CA"
+    },
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement"
+    },
+    {
+     "id": "reglement-interieur",
+     "titre": "Règlement intérieur, sanctions, portable"
+    },
+    {
+     "id": "conseil-de-discipline",
+     "titre": "Commission éducative et conseil de discipline"
+    },
+    {
+     "id": "projet-etablissement",
+     "titre": "Projet d’établissement, contrat d’objectifs, auto-évaluation"
+    },
+    {
+     "id": "elections-ca",
+     "titre": "Élections au CA : listes, vote, mandat"
+    },
+    {
+     "id": "aesh-contrat",
+     "titre": "AESH : contrat, salaire, mutuelle"
+    },
+    {
+     "id": "aesh-emploi-du-temps",
+     "titre": "AESH : emploi du temps et temps de travail"
+    }
+   ],
+   "phrases": [
+    "05a8a4791b",
+    "0629adf162",
+    "070f95f89f",
+    "0ef34dff68",
+    "10746acd86",
+    "1183baa0c2",
+    "1a709f9d5d",
+    "1b55e5a8d3",
+    "1f0654d73d",
+    "33c4140816",
+    "3bf9b6f0fb",
+    "44d3af488e",
+    "5aba402f03",
+    "5e67575845",
+    "64dc9a22d6",
+    "6cb0af0283",
+    "74aab00e6f",
+    "74c3bdfc0a",
+    "7a03a2f3f2",
+    "8d34c880bc",
+    "94fdf37e15",
+    "a0994566ba",
+    "a446a4bc31",
+    "a66ac4f7fc",
+    "b64a1d2b74",
+    "b92eedac83",
+    "c0b83d965e",
+    "c52d490ed5",
+    "c57086f336",
+    "c8298f2145",
+    "cd7629bb9a",
+    "e5395fad55",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "faq_snes": {
+   "titre": "Foire aux questions du SNES-FSU",
+   "url": "https://www.snes.edu/",
+   "fiches": [
+    {
+     "id": "etat-vs-emploi-du-temps",
+     "titre": "État VS et emploi du temps"
+    },
+    {
+     "id": "heure-de-vie-de-classe",
+     "titre": "Heures de vie de classe : ce que disent vraiment les textes"
+    },
+    {
+     "id": "devoirs-communs-examens-blancs",
+     "titre": "Devoirs communs, brevets blancs : obligatoires ?"
+    },
+    {
+     "id": "sorties-et-voyages",
+     "titre": "Sorties et voyages scolaires"
+    }
+   ],
+   "phrases": [
+    "02cdfaaefc",
+    "05b513df36",
+    "096808a2db",
+    "0ec148374b",
+    "22a052fca1",
+    "29540ed328",
+    "42d6a4b6ba",
+    "6038600016",
+    "623177c4a4",
+    "661ed8ec3e",
+    "721a1bac92",
+    "7642731f6a",
+    "7b907dffa2",
+    "8042b0a16d",
+    "89e8e637c6",
+    "8e9bb039a7",
+    "9a5d4b6105",
+    "a0994566ba",
+    "c8298f2145",
+    "cae12eeca6",
+    "d626637131",
+    "db8ee4bf8c",
+    "e79cc2535e",
+    "eae7031334",
+    "ed29950d23",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "continuite": {
+   "titre": "Une « continuité pédagogique » individualisée et permanente ?",
+   "url": "https://www.snes.edu/",
+   "fiches": [
+    {
+     "id": "continuite-pedagogique",
+     "titre": "Élève absent : faut-il tout mettre en ligne ?"
+    }
+   ],
+   "phrases": [
+    "02cdfaaefc",
+    "05b513df36",
+    "096808a2db",
+    "0ec148374b",
+    "22a052fca1",
+    "29540ed328",
+    "42d6a4b6ba",
+    "6038600016",
+    "623177c4a4",
+    "661ed8ec3e",
+    "721a1bac92",
+    "7642731f6a",
+    "7b907dffa2",
+    "8042b0a16d",
+    "89e8e637c6",
+    "8e9bb039a7",
+    "9a5d4b6105",
+    "a0994566ba",
+    "c8298f2145",
+    "cae12eeca6",
+    "d626637131",
+    "db8ee4bf8c",
+    "e79cc2535e",
+    "eae7031334",
+    "ed29950d23",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "obeissance": {
+   "titre": "Fonctionnaire et obéissance : quel lien ?",
+   "url": "https://www.snes.edu/",
+   "fiches": [
+    {
+     "id": "devoir-de-reserve",
+     "titre": "Obéir, se conformer, « devoir de réserve » : ce que dit vraiment le droit"
+    }
+   ],
+   "phrases": [
+    "02cdfaaefc",
+    "05b513df36",
+    "096808a2db",
+    "0ec148374b",
+    "22a052fca1",
+    "29540ed328",
+    "42d6a4b6ba",
+    "6038600016",
+    "623177c4a4",
+    "661ed8ec3e",
+    "721a1bac92",
+    "7642731f6a",
+    "7b907dffa2",
+    "8042b0a16d",
+    "89e8e637c6",
+    "8e9bb039a7",
+    "9a5d4b6105",
+    "a0994566ba",
+    "c8298f2145",
+    "cae12eeca6",
+    "d626637131",
+    "db8ee4bf8c",
+    "e79cc2535e",
+    "eae7031334",
+    "ed29950d23",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "s3_lille": {
+   "titre": "Publications du SNES-FSU Lille",
+   "url": "https://lille.snes.edu/",
+   "fiches": [
+    {
+     "id": "etat-vs-emploi-du-temps",
+     "titre": "État VS et emploi du temps"
+    },
+    {
+     "id": "missions-particulieres-imp",
+     "titre": "Missions particulières (IMP)"
+    },
+    {
+     "id": "continuite-pedagogique",
+     "titre": "Élève absent : faut-il tout mettre en ligne ?"
+    },
+    {
+     "id": "devoirs-communs-examens-blancs",
+     "titre": "Devoirs communs, brevets blancs : obligatoires ?"
+    },
+    {
+     "id": "sorties-et-voyages",
+     "titre": "Sorties et voyages scolaires"
+    },
+    {
+     "id": "quart-heure-lecture",
+     "titre": "« Quart d’heure lecture » : peut-on l’imposer ?"
+    },
+    {
+     "id": "robot-ted-i",
+     "titre": "Robot de téléprésence (Ted-I) : volontariat obligatoire"
+    }
+   ],
+   "phrases": [
+    "0669f3f03b",
+    "088dd8f49d",
+    "09e6ce6f97",
+    "0e0fd52074",
+    "120b1f83d7",
+    "1483e00665",
+    "19b6cd4b6f",
+    "1b7f794317",
+    "226cfd9e45",
+    "24ead14c29",
+    "296cfa987f",
+    "3645e74eb1",
+    "3975053bdb",
+    "40ca2b6bd4",
+    "40d3de7fd9",
+    "424705c6b8",
+    "42ba8d3c5b",
+    "4e9fd2c43b",
+    "4ec810bd68",
+    "539ea770e2",
+    "5e47af8843",
+    "6656915a51",
+    "676fc55cc2",
+    "6a54d1bdd4",
+    "6fd729dde8",
+    "71fd2d1797",
+    "734c1b21c8",
+    "7b720fa104",
+    "816b9bad3c",
+    "81f7e0bcd6",
+    "897e1c53d8",
+    "8babbfacb3",
+    "94fa79c188",
+    "97089e2ceb",
+    "99009eb030",
+    "9d5e428286",
+    "a4240b370f",
+    "b36cc6d45e",
+    "bc545c1514",
+    "bf450d83ac",
+    "c40c6b487a",
+    "c487837ba8",
+    "cca52ade4b",
+    "cd56586f4e",
+    "cf4d82a6de",
+    "d5ed5b701b",
+    "e5537a97a7",
+    "e5b6a44e3e",
+    "e789b6ad14",
+    "e79475fa49",
+    "ecaa036a64",
+    "ecd245ced7",
+    "f5cebc32b6",
+    "f94366b501",
+    "fcecb336ed"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "aed": {
+   "titre": "AED : n’acceptez plus ce qui sort de vos missions !",
+   "url": "https://www.snes.edu/metiers/aed/",
+   "fiches": [
+    {
+     "id": "aed-missions",
+     "titre": "AED : vos missions, et rien que vos missions"
+    },
+    {
+     "id": "aed-limites",
+     "titre": "AED : vidéosurveillance, mobilisations, grève à l’internat"
+    }
+   ],
+   "phrases": [
+    "0226f0915b",
+    "050d234838",
+    "073d2d9bc1",
+    "0ef2df6871",
+    "173d89ab37",
+    "18dcf51547",
+    "1cb7d388b8",
+    "1cb9046534",
+    "2db26f2e43",
+    "2fb62790c3",
+    "351ae4cd16",
+    "35c92c347c",
+    "376cfef70e",
+    "405ee48bc9",
+    "42dc71e6b4",
+    "5a5f37ef51",
+    "5b2cc4660e",
+    "62ea7029a4",
+    "6349fdc292",
+    "661ed8ec3e",
+    "85dd9c31d7",
+    "8701d6efe9",
+    "87a051cfcb",
+    "89a0d14af0",
+    "8eab6638fa",
+    "92ec49866e",
+    "986beb35d8",
+    "9953e89ef4",
+    "9a6aaa91b5",
+    "a0994566ba",
+    "a16913c158",
+    "a80a815744",
+    "b7ba11647e",
+    "b9faf5b375",
+    "baef5e6f16",
+    "bc8bdbbf59",
+    "be8718459c",
+    "c18e9ea055",
+    "c6325b9e0e",
+    "c8298f2145",
+    "ca1bb86833",
+    "ca9be67389",
+    "d626637131",
+    "d9158769f5",
+    "db8ee4bf8c",
+    "dc3b9b7c3b",
+    "dee2f7a4c2",
+    "e195054dff",
+    "e3bd9537ca",
+    "e5333e6941",
+    "e68e0e015d",
+    "ea9f56489d",
+    "ee3c4ff6e4",
+    "ef6968ac16",
+    "f468b49038",
+    "fb1d210eed"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "aesh": {
+   "titre": "AESH",
+   "url": "https://www.snes.edu/metiers/aesh/",
+   "fiches": [
+    {
+     "id": "aed-contrat",
+     "titre": "AED : contrat, temps de travail, rémunération"
+    },
+    {
+     "id": "aesh-contrat",
+     "titre": "AESH : contrat, salaire, mutuelle"
+    },
+    {
+     "id": "aesh-emploi-du-temps",
+     "titre": "AESH : emploi du temps et temps de travail"
+    },
+    {
+     "id": "aesh-missions",
+     "titre": "AESH : vos missions et leurs limites"
+    }
+   ],
+   "phrases": [
+    "01a429830c",
+    "073d2d9bc1",
+    "1911f56c7d",
+    "28ddd5e445",
+    "2db26f2e43",
+    "31c0156157",
+    "35ca0e9d91",
+    "372e7f493c",
+    "3f1f0e4654",
+    "41accd06d9",
+    "4cc4fa35b1",
+    "4cece540c8",
+    "4f0145b559",
+    "58a327c6eb",
+    "5a5f37ef51",
+    "62ea7029a4",
+    "661ed8ec3e",
+    "68579290b5",
+    "70430454ab",
+    "752165e939",
+    "770b41709b",
+    "7ec23c4e60",
+    "807ec783dc",
+    "8701d6efe9",
+    "8a16728961",
+    "8da683dbf5",
+    "997760d2f4",
+    "a0994566ba",
+    "a16913c158",
+    "b2928f7d85",
+    "b3f8884251",
+    "b4be02d187",
+    "bcb65df2e1",
+    "be8718459c",
+    "bff9bc174e",
+    "c00d28eae3",
+    "c01e977e41",
+    "c4ca5d3a8f",
+    "c54dac301d",
+    "c6325b9e0e",
+    "c8298f2145",
+    "cf8b793ec7",
+    "d1ce1dab1f",
+    "d626637131",
+    "d7f557dd7a",
+    "db8ee4bf8c",
+    "dcc4b7e4e9",
+    "e005b92894",
+    "e195054dff",
+    "e44b130f6a",
+    "ec5a2b0aad",
+    "ee3c4ff6e4",
+    "f239ba001b",
+    "f6b15693ed",
+    "f7404da098"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "decret_ors": {
+   "titre": "Décret n° 2014-940 du 20 août 2014 (obligations de service)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000029390906",
+   "fiches": [
+    {
+     "id": "suis-je-oblige",
+     "titre": "Convocation, ordre de mission : suis-je obligé·e ?"
+    },
+    {
+     "id": "maxima-de-service",
+     "titre": "Combien d’heures dois-je faire ?"
+    },
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    },
+    {
+     "id": "missions-particulieres-imp",
+     "titre": "Missions particulières (IMP)"
+    },
+    {
+     "id": "professeurs-documentalistes",
+     "titre": "Professeur·es documentalistes : votre service"
+    },
+    {
+     "id": "stagiaires",
+     "titre": "Professeur·es stagiaires : vos droits"
+    },
+    {
+     "id": "conseil-de-classe",
+     "titre": "Conseils de classe : participation n’est pas présence"
+    },
+    {
+     "id": "imp-en-ca",
+     "titre": "IMP et décharges : ce que vote le CA"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "circ_ors": {
+   "titre": "Circulaire n° 2015-057 du 29 avril 2015 (missions et obligations de service)",
+   "url": "https://www.education.gouv.fr/bo/15/Hebdo14/MENH1506031C.htm",
+   "fiches": [
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    },
+    {
+     "id": "reunions-obligatoires",
+     "titre": "Réunions : convoqué·e ou convié·e ? Obligatoire ou non ?"
+    },
+    {
+     "id": "heure-de-vie-de-classe",
+     "titre": "Heures de vie de classe : ce que disent vraiment les textes"
+    },
+    {
+     "id": "professeurs-documentalistes",
+     "titre": "Professeur·es documentalistes : votre service"
+    },
+    {
+     "id": "conseil-de-classe",
+     "titre": "Conseils de classe : participation n’est pas présence"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "le site refuse les robots (403) : à vérifier à la main"
+  },
+  "cgfp": {
+   "titre": "Code général de la fonction publique",
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044416551",
+   "fiches": [
+    {
+     "id": "suis-je-oblige",
+     "titre": "Convocation, ordre de mission : suis-je obligé·e ?"
+    },
+    {
+     "id": "entretien-direction",
+     "titre": "Entretien avec la direction : vos droits"
+    },
+    {
+     "id": "arret-maladie",
+     "titre": "Arrêt maladie et temps partiel thérapeutique"
+    },
+    {
+     "id": "conges-longs",
+     "titre": "Congé de longue maladie, congé de longue durée"
+    },
+    {
+     "id": "naissance-adoption",
+     "titre": "Naissance et adoption : vos congés"
+    },
+    {
+     "id": "temps-partiel-disponibilite",
+     "titre": "Temps partiel et disponibilité"
+    },
+    {
+     "id": "formation-cpf",
+     "titre": "Formation continue, CPF, congé de formation"
+    },
+    {
+     "id": "professeurs-contractuels",
+     "titre": "Professeur·es contractuel·les : vos droits"
+    },
+    {
+     "id": "mutations-inter-2027",
+     "titre": "Mutations 2027 : la phase inter"
+    },
+    {
+     "id": "protection-fonctionnelle",
+     "titre": "Agressé·e, menacé·e, diffamé·e : la protection fonctionnelle"
+    },
+    {
+     "id": "accident-de-service",
+     "titre": "Accident de service, de trajet, maladie professionnelle : le CITIS"
+    },
+    {
+     "id": "heure-information-syndicale",
+     "titre": "L’heure d’information syndicale (HIS)"
+    },
+    {
+     "id": "stage-syndical",
+     "titre": "Stage de formation syndicale : 12 jours par an"
+    },
+    {
+     "id": "devoir-de-reserve",
+     "titre": "Obéir, se conformer, « devoir de réserve » : ce que dit vraiment le droit"
+    },
+    {
+     "id": "cumul-activites",
+     "titre": "Cumul d’activités : ce qui est permis"
+    },
+    {
+     "id": "faire-greve",
+     "titre": "Faire grève"
+    },
+    {
+     "id": "harcelement-violences-sexistes",
+     "titre": "Harcèlement, violences sexistes et sexuelles : vos droits"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "circ_his": {
+   "titre": "Circulaire n° 2014-120 du 16 septembre 2014 (réunions d’information syndicale)",
+   "url": "https://www.education.gouv.fr/bo/14/Hebdo34/MENH1417839C.htm",
+   "fiches": [
+    {
+     "id": "heure-information-syndicale",
+     "titre": "L’heure d’information syndicale (HIS)"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "le site refuse les robots (403) : à vérifier à la main"
+  },
+  "circ_imp": {
+   "titre": "Circulaire n° 2015-058 du 29 avril 2015 (missions particulières, IMP)",
+   "url": "https://www.education.gouv.fr/bo/15/Hebdo14/MENH1506032C.htm",
+   "fiches": [
+    {
+     "id": "missions-particulieres-imp",
+     "titre": "Missions particulières (IMP)"
+    },
+    {
+     "id": "imp-en-ca",
+     "titre": "IMP et décharges : ce que vote le CA"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "le site refuse les robots (403) : à vérifier à la main"
+  },
+  "code_defense": {
+   "titre": "Code de la défense",
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071307",
+   "fiches": [
+    {
+     "id": "devoir-de-reserve",
+     "titre": "Obéir, se conformer, « devoir de réserve » : ce que dit vraiment le droit"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "arrete_college": {
+   "titre": "Arrêté du 19 mai 2015 relatif à l’organisation des enseignements dans les classes de collège",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000030613339",
+   "fiches": [
+    {
+     "id": "heure-de-vie-de-classe",
+     "titre": "Heures de vie de classe : ce que disent vraiment les textes"
+    },
+    {
+     "id": "organisation-pedagogique",
+     "titre": "Groupes de besoins, soutien, AP : c’est le CA qui décide"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_aed": {
+   "titre": "Décret n° 2003-484 du 6 juin 2003 (assistants d’éducation)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000412591",
+   "fiches": [
+    {
+     "id": "aed-contrat",
+     "titre": "AED : contrat, temps de travail, rémunération"
+    },
+    {
+     "id": "aed-missions",
+     "titre": "AED : vos missions, et rien que vos missions"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_aesh": {
+   "titre": "Décret n° 2014-724 du 27 juin 2014 (AESH)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000029147713",
+   "fiches": [
+    {
+     "id": "aesh-contrat",
+     "titre": "AESH : contrat, salaire, mutuelle"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_tzr": {
+   "titre": "Décret n° 99-823 du 17 septembre 1999 (fonctions de remplacement)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000212764",
+   "fiches": [
+    {
+     "id": "tzr-affectation",
+     "titre": "TZR : affectation et suppléances"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_issr": {
+   "titre": "Décret n° 89-825 du 9 novembre 1989 (ISSR)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000881259",
+   "fiches": [
+    {
+     "id": "tzr-indemnites",
+     "titre": "TZR : ISSR et frais de déplacement"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "circ_pp": {
+   "titre": "Circulaire n° 2018-108 du 10 octobre 2018 (rôle du professeur principal)",
+   "url": "https://www.education.gouv.fr/bo/18/Hebdo33/MENE1823888C.htm",
+   "fiches": [
+    {
+     "id": "heure-de-vie-de-classe",
+     "titre": "Heures de vie de classe : ce que disent vraiment les textes"
+    },
+    {
+     "id": "isoe-professeur-principal",
+     "titre": "ISOE et professeur·e principal·e"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "le site refuse les robots (403) : à vérifier à la main"
+  },
+  "arrete_solidarite": {
+   "titre": "Arrêté du 4 novembre 2005 fixant la journée de solidarité (éducation nationale)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000451367",
+   "fiches": [
+    {
+     "id": "demi-journees-banalisees",
+     "titre": "Demi-journées banalisées, journée de solidarité, journées académiques : qui doit venir ?"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "calendrier": {
+   "titre": "Arrêté du 22 octobre 2025 fixant le calendrier scolaire 2026-2027",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052416058",
+   "fiches": [
+    {
+     "id": "demi-journees-banalisees",
+     "titre": "Demi-journées banalisées, journée de solidarité, journées académiques : qui doit venir ?"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "vademecum_examens": {
+   "titre": "Vade-mecum examens du SNES-FSU",
+   "url": "https://www.snes.edu/wp-content/uploads/2024/04/Vademecum-examens-2024.pdf",
+   "fiches": [
+    {
+     "id": "examens-dnb",
+     "titre": "Examens (DNB) : surveillance, jury, convocation"
+    }
+   ],
+   "phrases": [
+    "0058fac2b0",
+    "008fd76009",
+    "017485ad57",
+    "021ce2ee52",
+    "0228afa571",
+    "022d7f50b4",
+    "0405ca86aa",
+    "04d664eafb",
+    "06389ec70f",
+    "06ced62204",
+    "07acae178b",
+    "086707eebb",
+    "087f5b7c85",
+    "088710299c",
+    "08d420dadd",
+    "096e5bd38f",
+    "0a1f66ce1d",
+    "1047d62256",
+    "10b9f2b7b2",
+    "10c23ac9aa",
+    "14b1110225",
+    "14ff6cf6c9",
+    "158fbad620",
+    "15aaffa676",
+    "15d0638360",
+    "16ea1ecf09",
+    "16f7ee030a",
+    "1861b347ff",
+    "1932d2cb29",
+    "193823c222",
+    "196b972367",
+    "1a9fd25954",
+    "1aa0ff2493",
+    "1b9de76f53",
+    "1bc290b2a6",
+    "1d8a0ff810",
+    "1e04dc0368",
+    "1e5c40abac",
+    "1ec7895797",
+    "1ef84daff8",
+    "1f1a2cd1f4",
+    "1fee5d27aa",
+    "1fef88043f",
+    "205769f583",
+    "20b49d5080",
+    "23c4b7969a",
+    "23df068466",
+    "2505226cbc",
+    "25ccb3b3ee",
+    "25edd9dc5b",
+    "26233ddb07",
+    "2628c11b6a",
+    "26577cf4d3",
+    "26a5e4f0fe",
+    "27f961af55",
+    "29972c5729",
+    "2a5934c8f5",
+    "2adfe06eab",
+    "2ae181d11a",
+    "2b561cabd6",
+    "2c2b77152f",
+    "2cf97b2d6c",
+    "2dde758dcd",
+    "2ee5cd5274",
+    "2fb82fcd0a",
+    "3172119639",
+    "3214890914",
+    "3292da2e64",
+    "33240e8658",
+    "3444170caa",
+    "35039065aa",
+    "36268b4264",
+    "376b858dbe",
+    "3885a22b0f",
+    "389dfd83f2",
+    "3908760b7c",
+    "3994ea6303",
+    "399ad7a7e9",
+    "3ae4306abe",
+    "3dc3226205",
+    "3dc75fc322",
+    "3e7adf18ca",
+    "3eb2be6cd3",
+    "407c118135",
+    "411a33891b",
+    "413d0250ac",
+    "4237d50e70",
+    "4254614a90",
+    "430c9c6aad",
+    "45121547a5",
+    "4562016829",
+    "45bf659afc",
+    "4780b6ebcc",
+    "4797cd1177",
+    "48133510c4",
+    "4921d89233",
+    "4b80976ce2",
+    "4c4a6243c7",
+    "4c58b6b69d",
+    "4dbbe098e1",
+    "4e11866edf",
+    "4e5be2f2ae",
+    "505512b702",
+    "52ddc28da5",
+    "535ec376f2",
+    "53aaa8fcbb",
+    "5498ca5992",
+    "577323bfc0",
+    "57ab75060e",
+    "587ead20b0",
+    "59b2c518f2",
+    "5ac3c5e1e7",
+    "5b60e98080",
+    "5baf2bb990",
+    "5bb1414cc6",
+    "5c4e94a08a",
+    "5e90a31c22",
+    "5fb0be677f",
+    "5fdd47e1ac",
+    "60380ad24b",
+    "60c0853963",
+    "61ca3a31b8",
+    "6257e5e7fb",
+    "64099c12da",
+    "64b385a143",
+    "64b6f9fd17",
+    "6599dca032",
+    "65b4f8bdbf",
+    "65c7bbd43c",
+    "65fbea61b4",
+    "686a82e4a9",
+    "689a14dca7",
+    "6b3d3406d7",
+    "6d7713aebf",
+    "6e2ea12022",
+    "6ed4a28ec6",
+    "6f55624955",
+    "6f6c5830fc",
+    "6f9eb6aeb2",
+    "6faca621e1",
+    "70063fad83",
+    "707defed64",
+    "70be69a811",
+    "71adf7ba83",
+    "73a54051e1",
+    "7420c5d97a",
+    "773c03bddc",
+    "77ececf868",
+    "79c072704c",
+    "79da21c1b6",
+    "7a112fdc6d",
+    "7a427a36dd",
+    "7c5c2a92e3",
+    "7ea1b263b3",
+    "7fd05efa55",
+    "8011774afa",
+    "80d9f0aa52",
+    "81da3676df",
+    "86232fbf0c",
+    "8707c43421",
+    "8756d6c653",
+    "87e50b917a",
+    "882bc8d3e8",
+    "888916b52f",
+    "8a2b4ba069",
+    "8ae7e64df9",
+    "8b521d9bdc",
+    "8bf0a88484",
+    "8cd30af84d",
+    "8da0e706e1",
+    "8fa9d4efa7",
+    "8fd2e100a1",
+    "8ff081505a",
+    "903765b7c2",
+    "92b003d732",
+    "930007199d",
+    "93fe346e51",
+    "942bd2f1da",
+    "9604242c1f",
+    "970a9f9a8a",
+    "978ba66987",
+    "97ce95fe7d",
+    "98d9ef6402",
+    "98e9452f0e",
+    "994e79ee77",
+    "998e88c82d",
+    "99a6d914d2",
+    "9dc3d9e7f6",
+    "a176a55444",
+    "a1992a2763",
+    "a1d17f01b6",
+    "a1da68cf34",
+    "a605e6993f",
+    "a73d61a4cb",
+    "a78478481d",
+    "a7f027bd05",
+    "a93431aab5",
+    "aa1aa633ce",
+    "aa2f7a1023",
+    "aabafba6a0",
+    "aafb7ea82e",
+    "abd620b4c0",
+    "ac0adac1f6",
+    "ac9f8a51cf",
+    "accda993f8",
+    "ae67ad9e77",
+    "afaddc40e8",
+    "b170c342e8",
+    "b3041b92a5",
+    "b376b94e96",
+    "b4fed63fab",
+    "b50405e622",
+    "b5be404b2d",
+    "b6cc0a6626",
+    "b80d6b80c1",
+    "b81eba54f9",
+    "b8a81e8638",
+    "bb4a9371b2",
+    "bb87c617a9",
+    "bc3b78fe3c",
+    "bca541ec93",
+    "bcded7fbaa",
+    "bd3c63d6a6",
+    "be0731485f",
+    "bed3cf0f1d",
+    "bf3ac7968c",
+    "bf511c10a1",
+    "bf9afd632e",
+    "c2c35b4a6d",
+    "c2de3aa85d",
+    "c59ff3c2a2",
+    "c65b0517d3",
+    "c68ffee4ec",
+    "ca0f1af508",
+    "cd9b73b3f8",
+    "d1ffc21b12",
+    "d21ff2def5",
+    "d23aa886d4",
+    "d305dfa133",
+    "d331735d2d",
+    "d49f8d26b5",
+    "d4b8ff2d9a",
+    "d522b36a04",
+    "d82efede38",
+    "d847310984",
+    "d8670f619f",
+    "d8ed6fad43",
+    "d8fa18924c",
+    "d9140e38fa",
+    "d92f9d220c",
+    "d97e993f30",
+    "dba951de8f",
+    "dbb30bd813",
+    "dc0a0fa64e",
+    "dcdb5308e0",
+    "de5edc9933",
+    "deb6255827",
+    "deec8c0bb0",
+    "dfd05a7723",
+    "e01c5e49c2",
+    "e0582911cd",
+    "e176fe4d0a",
+    "e4bab3dbd0",
+    "e58bdce11a",
+    "e68c3db736",
+    "e6b62ac800",
+    "e6ba61456b",
+    "e740640f9f",
+    "e7793d1cf4",
+    "e7e3003471",
+    "e7f7228143",
+    "e8b6bdd68d",
+    "e93d52f3e8",
+    "eaacb700dc",
+    "ec0e3ad9f3",
+    "eea9200dd2",
+    "eeed5148fa",
+    "ef0f8dac7f",
+    "efdd0fcc64",
+    "efe94af91a",
+    "f15b4c2e4c",
+    "f1638c95e8",
+    "f20f3e6571",
+    "f26bb1664a",
+    "f32f289343",
+    "f507717c65",
+    "f58a3b60a0",
+    "f7eb798dcf",
+    "f99d230c6d",
+    "fa3ec77e79",
+    "fa744a6169",
+    "fb49b3e928",
+    "fc2d461c4e",
+    "fcc3139d78",
+    "fe0dae4266",
+    "ffb9e46e3e"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "decret_86_83": {
+   "titre": "Décret n° 86-83 du 17 janvier 1986 (agents contractuels de l’État)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000699956",
+   "fiches": [
+    {
+     "id": "entretien-direction",
+     "titre": "Entretien avec la direction : vos droits"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_deplacements": {
+   "titre": "Décret n° 2006-781 du 3 juillet 2006 (frais de déplacement, ordre de mission)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000242359",
+   "fiches": [
+    {
+     "id": "suis-je-oblige",
+     "titre": "Convocation, ordre de mission : suis-je obligé·e ?"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "crpa": {
+   "titre": "Code des relations entre le public et l’administration",
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000031366350",
+   "fiches": [
+    {
+     "id": "stage-syndical",
+     "titre": "Stage de formation syndicale : 12 jours par an"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_82_453": {
+   "titre": "Décret n° 82-453 du 28 mai 1982 (hygiène et sécurité du travail, droit de retrait)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000519520",
+   "fiches": [
+    {
+     "id": "droit-de-retrait",
+     "titre": "Danger grave et imminent : le droit de retrait"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_psc": {
+   "titre": "Décret n° 2022-633 du 22 avril 2022 (protection sociale complémentaire, État)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045641233",
+   "fiches": [
+    {
+     "id": "mutuelle-prevoyance",
+     "titre": "Mutuelle obligatoire et prévoyance"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "snes_sst": {
+   "titre": "Santé et sécurité au travail",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/sante-et-securite-au-travail-supplement-de-lus-n869/",
+   "fiches": [
+    {
+     "id": "accident-de-service",
+     "titre": "Accident de service, de trajet, maladie professionnelle : le CITIS"
+    },
+    {
+     "id": "droit-de-retrait",
+     "titre": "Danger grave et imminent : le droit de retrait"
+    },
+    {
+     "id": "harcelement-violences-sexistes",
+     "titre": "Harcèlement, violences sexistes et sexuelles : vos droits"
+    }
+   ],
+   "phrases": [
+    "51505d5451",
+    "65bc977198",
+    "7ee7deda14",
+    "a38dc039da",
+    "bac2f40744",
+    "dd6fecf994",
+    "f0e44c9427"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_psc": {
+   "titre": "Mutuelle obligatoire au 1er mai",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/mutuelle-obligatoire-au-1er-mai-supplement-de-lus-n866/",
+   "fiches": [
+    {
+     "id": "mutuelle-prevoyance",
+     "titre": "Mutuelle obligatoire et prévoyance"
+    }
+   ],
+   "phrases": [
+    "07938ae73e",
+    "1c9b2b9b35",
+    "1f897fc347",
+    "2a7e9ed2ff",
+    "37b020fa04",
+    "51505d5451",
+    "7ee7deda14",
+    "7f80921be5",
+    "a0994566ba",
+    "a38dc039da",
+    "b0377f2685",
+    "bac2f40744",
+    "c8298f2145",
+    "cdfe42d3ea",
+    "d2f84b0c2b",
+    "dd6fecf994",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "fsu_prevoyance_report": {
+   "titre": "Prévoyance collective : date limite d’affiliation reportée fin avril 2027",
+   "url": "https://06.fsu-snuipp.fr/article/prevoyance-collective-date-limite-d-039-affiliation-reportee-fin-avril-2027",
+   "fiches": [
+    {
+     "id": "mutuelle-prevoyance",
+     "titre": "Mutuelle obligatoire et prévoyance"
+    }
+   ],
+   "phrases": [
+    "9c44b7e747",
+    "9e3c98bf66"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_prevoyance": {
+   "titre": "PSC : l’offre prévoyance du contrat collectif",
+   "url": "https://www.snes.edu/article/psc-offre-prevoyance-contrat-collectif/",
+   "fiches": [
+    {
+     "id": "mutuelle-prevoyance",
+     "titre": "Mutuelle obligatoire et prévoyance"
+    }
+   ],
+   "phrases": [
+    "0304d5549c",
+    "045791b117",
+    "053ad91b12",
+    "0c719f7b14",
+    "0f0b6e0d27",
+    "0f6af48138",
+    "1552d81cbb",
+    "17efc9d93a",
+    "242305f789",
+    "29d26d71c5",
+    "2aeac4dd7f",
+    "2b48bd43e9",
+    "2c8eb779b6",
+    "2ee8c0da1b",
+    "43b68d42c6",
+    "47a9cb4d57",
+    "4c7180af45",
+    "51b717fdc9",
+    "52a7be55d0",
+    "533568a709",
+    "55402871b0",
+    "57018738d4",
+    "5cbd02f403",
+    "6854c936ec",
+    "77d2289afe",
+    "808f6d2f27",
+    "8235ee0042",
+    "83f0b59afc",
+    "8f8ce806c0",
+    "91d89ae1cb",
+    "a0994566ba",
+    "a208efaa97",
+    "a3eae0b534",
+    "ab0c5cbaa5",
+    "acdaa753d7",
+    "bb2145fa4a",
+    "c63a508ba0",
+    "c8298f2145",
+    "ce292ffdae",
+    "cf8ed18050",
+    "d4eb0e9e42",
+    "d66df5101a",
+    "d980105b1e",
+    "dba6de025b",
+    "e43466cfe7",
+    "e63f021594",
+    "eab6bdb90b",
+    "edcd1df644",
+    "ee3c4ff6e4",
+    "f2d496ed40",
+    "f8f6019abd",
+    "f9b18dac31",
+    "fbd4efcec6"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_protsoc": {
+   "titre": "Droits sociaux et santé",
+   "url": "https://www.snes.edu/ma-carriere/protection-sociale/droits-sociaux-et-sante-supplement-de-lus-n862/",
+   "fiches": [],
+   "phrases": [
+    "2071394880",
+    "2276f5e6e7",
+    "2a7e9ed2ff",
+    "51505d5451",
+    "7ee7deda14",
+    "a0994566ba",
+    "a38dc039da",
+    "bac2f40744",
+    "c8298f2145",
+    "d60d333381",
+    "dd6fecf994",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_decret_2026_705": {
+   "titre": "Congés maladie, temps partiel thérapeutique : ce que change le décret n° 2026-705",
+   "url": "https://www.snes.edu/article/conges-maladie-temps-partiel-therapeutique-ce-que-change-le-decret-n-2026-705/",
+   "fiches": [
+    {
+     "id": "arret-maladie",
+     "titre": "Arrêt maladie et temps partiel thérapeutique"
+    },
+    {
+     "id": "conges-longs",
+     "titre": "Congé de longue maladie, congé de longue durée"
+    }
+   ],
+   "phrases": [
+    "036e6806a6",
+    "09f44e65ea",
+    "0b20cbeb0f",
+    "0e2b71eb95",
+    "0eeef09a6d",
+    "10eac4b1da",
+    "120801d81b",
+    "14e28348f6",
+    "1b641801ab",
+    "227e48255f",
+    "235dedd9b6",
+    "2883eb93db",
+    "294027cf42",
+    "2a0dd40582",
+    "2a25179408",
+    "2bde9d22fb",
+    "2ce0afb1c4",
+    "2d3beefb0e",
+    "2d58b78390",
+    "2d73d24ffa",
+    "2e55f7b3a2",
+    "2e8fff0cdf",
+    "305c0e6452",
+    "332126ef22",
+    "36b9f5b286",
+    "3bd8790f42",
+    "40bdbebb18",
+    "4971f0fcca",
+    "4af74aa04c",
+    "4bcdf34e7c",
+    "4c40bdc80b",
+    "4ea73f6c63",
+    "50ebc97f2d",
+    "51c40506c0",
+    "54a30856ed",
+    "5863712047",
+    "58a676a4e9",
+    "5d265277a0",
+    "6028760fbf",
+    "606446b19c",
+    "664a85fcfe",
+    "692efe11d3",
+    "6a750e5e64",
+    "6ab4fd9b18",
+    "6c55fa4fe7",
+    "6e705e90a6",
+    "721deb5ebf",
+    "7367bc8482",
+    "73694ea50b",
+    "792fe47be0",
+    "7de6f59d31",
+    "7f7f270cba",
+    "8148da3afe",
+    "84b6f9dbaa",
+    "84c8fecc93",
+    "85bb808006",
+    "860f330be1",
+    "86300443f1",
+    "86995e3134",
+    "8c169bd5d0",
+    "931d3790a1",
+    "992ce58e8e",
+    "9a569dd7c4",
+    "9dc784230a",
+    "a0994566ba",
+    "a0d88e039f",
+    "a3c94cb7ba",
+    "a52a4481bd",
+    "a6a57442a1",
+    "a814ad706b",
+    "a9f1f037bc",
+    "ad1639de04",
+    "af1d433588",
+    "b05abec585",
+    "b0700f44a5",
+    "b2be25726e",
+    "b3fb9d884f",
+    "b481403798",
+    "b78673d405",
+    "b83fbff2e8",
+    "b907bccf99",
+    "bb24cc9df6",
+    "bb703567b0",
+    "bb94948f70",
+    "bdadf1e2a1",
+    "c0228603ca",
+    "c35fdca263",
+    "c45b3f41ea",
+    "c60f55b5f7",
+    "c8298f2145",
+    "ce9ac7170a",
+    "d25732abe1",
+    "d397cac15b",
+    "d521d156fa",
+    "d68d34820f",
+    "d714813e7e",
+    "d8c4244e0f",
+    "daa03266c7",
+    "dbb6e20264",
+    "dc251d2456",
+    "dcd9ea204c",
+    "ddf210052c",
+    "e0f4bd25d2",
+    "e1a21e2dae",
+    "e4a00f3104",
+    "eb60394501",
+    "ebce90cab0",
+    "ec4a327b42",
+    "ee3c4ff6e4",
+    "f2b110d6fc",
+    "f62537db74",
+    "f6e158afed",
+    "f7fce92384",
+    "f886b2bef5",
+    "f9f477a9d1",
+    "fade17da11"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "decret_85_986": {
+   "titre": "Décret n° 85-986 du 16 septembre 1985 (disponibilité)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000502401",
+   "fiches": [
+    {
+     "id": "temps-partiel-disponibilite",
+     "titre": "Temps partiel et disponibilité"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_contractuels_en": {
+   "titre": "Décret n° 2016-1171 du 29 août 2016 (agents contractuels enseignants, d’éducation et d’orientation)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033076257",
+   "fiches": [
+    {
+     "id": "professeurs-contractuels",
+     "titre": "Professeur·es contractuel·les : vos droits"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "snes_greve": {
+   "titre": "Droit de grève",
+   "url": "https://www.snes.edu/agissons/outils/droit-de-greve-31769/",
+   "fiches": [
+    {
+     "id": "faire-greve",
+     "titre": "Faire grève"
+    }
+   ],
+   "phrases": [
+    "04bcdecac3",
+    "07a80f8a7c",
+    "0b6fd3ba80",
+    "0c4253794c",
+    "0d96954d88",
+    "16cfc3deb1",
+    "26eea554be",
+    "33b0d524b6",
+    "359ba9c1b9",
+    "36f829a3fb",
+    "380f8bf22f",
+    "38aba9dc3d",
+    "3ac97d6f61",
+    "3c07c1e61b",
+    "405f4c4853",
+    "475861cc09",
+    "47d88e06e8",
+    "4a9c7383d2",
+    "54868a9e33",
+    "56373a6477",
+    "60f7ce6c92",
+    "61c0430fe0",
+    "623c428982",
+    "658e04a587",
+    "7143be6e6e",
+    "73cb2c3a15",
+    "750663ee62",
+    "7512a8df97",
+    "77fb62e4a7",
+    "7860a7f782",
+    "78a8cf6d71",
+    "7adc18b1a2",
+    "7fac2e4fe0",
+    "8ab4889add",
+    "8c7f1eaa29",
+    "913f1e7610",
+    "95931723c2",
+    "99cc01ce6a",
+    "9de66025ce",
+    "a288f515bd",
+    "a32f985728",
+    "a3b2a264df",
+    "a432ef4e91",
+    "a7e2c084ef",
+    "ae125faa1f",
+    "aeeefe2a86",
+    "b68cf43be9",
+    "b9984986c8",
+    "c55d55df51",
+    "c9732cafd5",
+    "ca36e79467",
+    "ce5ddfa5fd",
+    "cfe6fd4a69",
+    "d25abdcbc8",
+    "d3108e29c7",
+    "d55ee6b4d7",
+    "dd4ba3bc74",
+    "e175e5a28d",
+    "e28e0cf8a0",
+    "e2fd53ae9e",
+    "e3a7ff7b1f",
+    "e9a36d91cb",
+    "f4429d7f4d",
+    "f538297f4c",
+    "f6e9981aa4",
+    "f96fcad3bc"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_lille_omont": {
+   "titre": "Grève : l’arrêt Omont et le week-end",
+   "url": "https://lille.snes.edu/Greve-du-13-octobre-pas-de-chance-pour-l-arret-Omont.html",
+   "fiches": [
+    {
+     "id": "faire-greve",
+     "titre": "Faire grève"
+    }
+   ],
+   "phrases": [
+    "2cbffcb7d2",
+    "3d5932b267",
+    "b1e1c9e666",
+    "b3f654cb8a",
+    "e209c9dae1",
+    "e2cca6c27c"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_tp_retraite": {
+   "titre": "Le temps partiel et la retraite",
+   "url": "https://www.snes.edu/ma-carriere/retraites-carriere/le-temps-partiel-et-la-retraite-31943/",
+   "fiches": [
+    {
+     "id": "temps-partiel-disponibilite",
+     "titre": "Temps partiel et disponibilité"
+    }
+   ],
+   "phrases": [
+    "0775c51efa",
+    "1155154fe8",
+    "155da898a7",
+    "1c9bd2319e",
+    "2837b66dbe",
+    "2b138c9163",
+    "2c3d10f9a3",
+    "2d6ff18dc0",
+    "2fd89f2952",
+    "321b4639dc",
+    "3e7f629f84",
+    "3fea2b1842",
+    "43b74d16e2",
+    "45dadcd2ce",
+    "4c45117261",
+    "63a840a7eb",
+    "685e0040e2",
+    "781b9d71f4",
+    "85e8b2b53e",
+    "a67039a528",
+    "ae6d52e1ab",
+    "b394773aab",
+    "bdd0d9afaa",
+    "beff288150",
+    "cba14b6611",
+    "d753b7689a",
+    "e1e4d87573",
+    "e29bf18483",
+    "fee9120705"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_nontit": {
+   "titre": "Non-titulaires",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/non-titulaires-supplement-de-lus-n873/",
+   "fiches": [
+    {
+     "id": "professeurs-contractuels",
+     "titre": "Professeur·es contractuel·les : vos droits"
+    }
+   ],
+   "phrases": [
+    "339eb6307f",
+    "51505d5451",
+    "7ee7deda14",
+    "a38dc039da",
+    "bac2f40744",
+    "d348b6e349",
+    "dd6fecf994"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_ep2026": {
+   "titre": "Élections professionnelles 2026",
+   "url": "https://www.snes.edu/elections2026/comment-voter/",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026"
+    }
+   ],
+   "phrases": [
+    "01f1f381c8",
+    "0944cc2088",
+    "0b33ff3118",
+    "0e18695429",
+    "1310c4839a",
+    "18c470da58",
+    "1efb4d9150",
+    "32685d321a",
+    "32a27d182f",
+    "3e669359dc",
+    "428d904435",
+    "4b12047585",
+    "5911b345fb",
+    "5a58fb20a2",
+    "5b4093c6fb",
+    "85d906ab66",
+    "90d3ac013a",
+    "a08a346522",
+    "a4514bd7cd",
+    "b8853e37f2",
+    "be61a2d817",
+    "bf593c1179",
+    "cb89bfae07",
+    "cf40a2c4e0",
+    "d5a80309a5",
+    "daaa830de5",
+    "dc0e94e01e",
+    "e23c3b4339",
+    "e29f1a9121",
+    "e4f7608ad0",
+    "e8f8017725",
+    "e9efd1c39d",
+    "ea846c9d82",
+    "eaae23be2c",
+    "fb9b9e9ea6",
+    "fd07119aa3"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_lille_ep2026": {
+   "titre": "Pense-bête élections professionnelles 2026",
+   "url": "https://lille.snes.edu/Pense-bete-EP2026.html",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026"
+    }
+   ],
+   "phrases": [
+    "8bd3f5b7cb"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_mutations": {
+   "titre": "Mutations 2027",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/mutations-2027-supplement-de-lus-n876/",
+   "fiches": [
+    {
+     "id": "mutations-inter-2027",
+     "titre": "Mutations 2027 : la phase inter"
+    }
+   ],
+   "phrases": [
+    "51505d5451",
+    "7ee7deda14",
+    "9493f5f35f",
+    "a0994566ba",
+    "a38dc039da",
+    "bac2f40744",
+    "c8298f2145",
+    "dd6fecf994",
+    "ee3c4ff6e4",
+    "efaf978302"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_stagiaires": {
+   "titre": "Mémo stagiaires 2026-2027",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/memo-stagiaires-2026-2027-supplement-de-lus-n872/",
+   "fiches": [
+    {
+     "id": "stagiaires",
+     "titre": "Professeur·es stagiaires : vos droits"
+    }
+   ],
+   "phrases": [
+    "234f0bb3bd",
+    "51505d5451",
+    "56ffefbfc6",
+    "6491b0d807",
+    "7ee7deda14",
+    "a0994566ba",
+    "a38dc039da",
+    "bac2f40744",
+    "c8298f2145",
+    "dd6fecf994",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_doc": {
+   "titre": "Professeur·es documentalistes",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/professeur-es-documentaliste-supplement-de-lus-n867/",
+   "fiches": [
+    {
+     "id": "professeurs-documentalistes",
+     "titre": "Professeur·es documentalistes : votre service"
+    }
+   ],
+   "phrases": [
+    "35d9f31c9c",
+    "51505d5451",
+    "7ee7deda14",
+    "a38dc039da",
+    "bac2f40744",
+    "dd6fecf994",
+    "e6500befb6"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_femmes": {
+   "titre": "Femmes",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/femmes-supplement-de-lus-n867/",
+   "fiches": [
+    {
+     "id": "harcelement-violences-sexistes",
+     "titre": "Harcèlement, violences sexistes et sexuelles : vos droits"
+    }
+   ],
+   "phrases": [
+    "23d5dad3df",
+    "23f0ef5052",
+    "51505d5451",
+    "7362acc913",
+    "7642731f6a",
+    "7ee7deda14",
+    "a38dc039da",
+    "b32ba066cf",
+    "b5365f0718",
+    "bac2f40744",
+    "c664e419da",
+    "c798bc6ad0",
+    "d5a90297f9",
+    "dd6fecf994"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_remun": {
+   "titre": "Rémunérations et carrières",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/remunerations-et-carrieres-supplement-us-n874/",
+   "fiches": [
+    {
+     "id": "isoe-professeur-principal",
+     "titre": "ISOE et professeur·e principal·e"
+    },
+    {
+     "id": "tzr-indemnites",
+     "titre": "TZR : ISSR et frais de déplacement"
+    }
+   ],
+   "phrases": [
+    "51505d5451",
+    "787f35606b",
+    "7ee7deda14",
+    "a38dc039da",
+    "bac2f40744",
+    "cc2cc29a6e",
+    "dd6fecf994"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_aed875": {
+   "titre": "AED, personnels-clés dans les établissements",
+   "url": "https://www.snes.edu/publications/les-supplements-de-lus/aed-supplement-de-lus-n875/",
+   "fiches": [
+    {
+     "id": "aed-missions",
+     "titre": "AED : vos missions, et rien que vos missions"
+    }
+   ],
+   "phrases": [
+    "06b331fc6c",
+    "51505d5451",
+    "6be6f2b093",
+    "7ee7deda14",
+    "a38dc039da",
+    "bac2f40744",
+    "dd6fecf994"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "snes_tzr875": {
+   "titre": "TZR : pour vos droits",
+   "url": "https://www.snes.edu/article/tzr-supplement-de-lus-n875/",
+   "fiches": [
+    {
+     "id": "tzr-affectation",
+     "titre": "TZR : affectation et suppléances"
+    }
+   ],
+   "phrases": [
+    "51505d5451",
+    "7ee7deda14",
+    "9c553237ce",
+    "a0994566ba",
+    "a38dc039da",
+    "bac2f40744",
+    "c2ed7706d1",
+    "c8298f2145",
+    "dd6fecf994",
+    "ee3c4ff6e4"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "ddhc": {
+   "titre": "Déclaration des droits de l’homme et du citoyen de 1789",
+   "url": "https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "fiches": [
+    {
+     "id": "entretien-direction",
+     "titre": "Entretien avec la direction : vos droits"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "decret_temps_partiel": {
+   "titre": "Décret n° 82-624 du 20 juillet 1982 (temps partiel des fonctionnaires de l’État)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000519819",
+   "fiches": [
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    },
+    {
+     "id": "temps-partiel-disponibilite",
+     "titre": "Temps partiel et disponibilité"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "snes_hs": {
+   "titre": "Les heures supplémentaires : HSA, HSE, exemptions",
+   "url": "https://www.snes.edu/carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
+   "fiches": [
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    }
+   ],
+   "phrases": [
+    "05182dd673",
+    "0b47febb1a",
+    "10776b97f1",
+    "1bbe9ba36f",
+    "27a7de2b3d",
+    "296b499ae5",
+    "2db26f2e43",
+    "32fb4f6474",
+    "35b29a99c5",
+    "39964f83e0",
+    "3ceec6b042",
+    "5aa59f71c1",
+    "6b35a9dd6e",
+    "6cac482aac",
+    "7c8b1fbb14",
+    "90b4e8fd40",
+    "9e463ea73a",
+    "a0994566ba",
+    "a8b2e84672",
+    "affff89dc1",
+    "bcb528ef30",
+    "c8298f2145",
+    "ce3edb2bd8",
+    "d14b401956",
+    "d1799bb38d",
+    "e1dca3c2bb",
+    "e827855005",
+    "e91fe75cd4",
+    "ee3c4ff6e4",
+    "f39c356da5",
+    "fb8084a4d0",
+    "fc4ed831d2",
+    "fdbabc91e8"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "redirigée",
+   "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
+   "instable": false
+  },
+  "decret_sante": {
+   "titre": "Décret n° 86-442 du 14 mars 1986 (médecins agréés, congés de maladie, temps partiel thérapeutique)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000884830",
+   "fiches": [
+    {
+     "id": "heures-supplementaires",
+     "titre": "Heures supplémentaires : HSA et HSE"
+    },
+    {
+     "id": "arret-maladie",
+     "titre": "Arrêt maladie et temps partiel thérapeutique"
+    },
+    {
+     "id": "conges-longs",
+     "titre": "Congé de longue maladie, congé de longue durée"
+    },
+    {
+     "id": "accident-de-service",
+     "titre": "Accident de service, de trajet, maladie professionnelle : le CITIS"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "circ_regle": {
+   "titre": "Circulaire n° 2014-059 du 27 mai 2014 (application de la règle, mesures de prévention et sanctions)",
+   "url": "https://www.education.gouv.fr/bo/14/Hebdo22/MENE1406107C.htm",
+   "fiches": [
+    {
+     "id": "punitions",
+     "titre": "Punitions : votre compétence, à ne pas confondre avec les sanctions"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "le site refuse les robots (403) : à vérifier à la main"
+  },
+  "service_public_punitions": {
+   "titre": "Quelles sont les punitions ou sanctions applicables au collège ou au lycée ?",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21057",
+   "fiches": [
+    {
+     "id": "punitions",
+     "titre": "Punitions : votre compétence, à ne pas confondre avec les sanctions"
+    }
+   ],
+   "phrases": [
+    "018233fcdf",
+    "023da649fb",
+    "0377d0608f",
+    "03ff20b0c5",
+    "043d5b0f11",
+    "07d6a51ac7",
+    "0a5374873f",
+    "14f2b929c7",
+    "155d00d4f0",
+    "15d51ab2b1",
+    "167024d651",
+    "17a74baa19",
+    "1a28bb9e8d",
+    "1b2e7824b6",
+    "1e679d21c3",
+    "1f74a24def",
+    "20d098addf",
+    "2339e32fec",
+    "23ce3fd540",
+    "24af9f542b",
+    "28a2cf3e50",
+    "28ea7a6665",
+    "2aa11ab169",
+    "2ac9a52d10",
+    "2b9e7c700b",
+    "2f1b85396b",
+    "3240b54207",
+    "32ba40ad04",
+    "32bd320ef5",
+    "3443be0aa8",
+    "3464e48d04",
+    "38d5a6be19",
+    "3a3fb82f51",
+    "3cabd489ee",
+    "404f2fe598",
+    "40a0ea1acc",
+    "4182301e20",
+    "472b149c1c",
+    "4b06337355",
+    "4b268013e2",
+    "4c24275635",
+    "4e2317e777",
+    "4e96898920",
+    "4f09f8c776",
+    "4f8d8aa8ee",
+    "51ae9852a1",
+    "5409b8c2ae",
+    "55206e8bf1",
+    "576f82382d",
+    "5bec4eef9e",
+    "5fb647520b",
+    "65d768ab9b",
+    "662f7076a9",
+    "69f3ba04c0",
+    "6b9cb0f26b",
+    "7117d40cd0",
+    "734be8b86f",
+    "74a895da84",
+    "74bc54f8af",
+    "785dd9f463",
+    "7ae4c48295",
+    "7d3f5f1b0d",
+    "7e5728866c",
+    "7f1f204ff6",
+    "86c6bda054",
+    "86f0a965b0",
+    "8883e11b85",
+    "8b585186e1",
+    "8f01b72f8a",
+    "908fc6fb69",
+    "928219356d",
+    "93bdaed53d",
+    "95924ab767",
+    "96f3594713",
+    "972dc6511f",
+    "99b2d45013",
+    "9ba9ffc4a0",
+    "9e713b0df6",
+    "a13d138f7e",
+    "a37552867c",
+    "a3a5d8d978",
+    "a9e16e28be",
+    "aa174e9d22",
+    "aaaab9c5bf",
+    "aab1505dc4",
+    "abf788f5f4",
+    "acdcf6e8d5",
+    "ace98ff29f",
+    "ad3d18e16b",
+    "ae8c5c45bf",
+    "aec4c58203",
+    "b08de2e4dc",
+    "b3f4f6809b",
+    "b5f1132ce0",
+    "b7dbf17f7e",
+    "bc53433293",
+    "c2a9959982",
+    "c2c36fd2be",
+    "c3549486b9",
+    "c5bc549ed6",
+    "c5faabbc19",
+    "c6417d6b51",
+    "cb3617c61d",
+    "cd143d3895",
+    "cd94366319",
+    "cf57127fbc",
+    "d663b59184",
+    "d6fb1615b0",
+    "da9f0a14b8",
+    "dac7e3bc41",
+    "dba13bb091",
+    "dc354b9adb",
+    "de23d436e1",
+    "dfc9f2a29c",
+    "e249415c6b",
+    "e27a27b646",
+    "e568643278",
+    "e5ecf38271",
+    "e668e06130",
+    "e6e8f18d08",
+    "e795ce0d6f",
+    "e8dbeebc89",
+    "e9d967ed68",
+    "eae493a715",
+    "ecb1d458cb",
+    "ee7d59e49c",
+    "ef6c1666c5",
+    "f01c39fb59",
+    "f10f811064",
+    "f28e010400",
+    "f3434e24f9",
+    "f377387cb5",
+    "f3a4bd5afa",
+    "f4672b9274",
+    "f506840128",
+    "f574a5eba6",
+    "f96744e880",
+    "fbd6bd52a4",
+    "fc4d0ecfc7"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "code_education": {
+   "titre": "Code de l’éducation",
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191",
+   "fiches": [
+    {
+     "id": "suis-je-oblige",
+     "titre": "Convocation, ordre de mission : suis-je obligé·e ?"
+    },
+    {
+     "id": "entretien-direction",
+     "titre": "Entretien avec la direction : vos droits"
+    },
+    {
+     "id": "reunions-obligatoires",
+     "titre": "Réunions : convoqué·e ou convié·e ? Obligatoire ou non ?"
+    },
+    {
+     "id": "examens-dnb",
+     "titre": "Examens (DNB) : surveillance, jury, convocation"
+    },
+    {
+     "id": "demi-journees-banalisees",
+     "titre": "Demi-journées banalisées, journée de solidarité, journées académiques : qui doit venir ?"
+    },
+    {
+     "id": "heure-de-vie-de-classe",
+     "titre": "Heures de vie de classe : ce que disent vraiment les textes"
+    },
+    {
+     "id": "isoe-professeur-principal",
+     "titre": "ISOE et professeur·e principal·e"
+    },
+    {
+     "id": "conseil-de-classe",
+     "titre": "Conseils de classe : participation n’est pas présence"
+    },
+    {
+     "id": "punitions",
+     "titre": "Punitions : votre compétence, à ne pas confondre avec les sanctions"
+    },
+    {
+     "id": "organisation-pedagogique",
+     "titre": "Groupes de besoins, soutien, AP : c’est le CA qui décide"
+    },
+    {
+     "id": "sorties-et-voyages",
+     "titre": "Sorties et voyages scolaires"
+    },
+    {
+     "id": "conseil-de-discipline",
+     "titre": "Commission éducative et conseil de discipline"
+    },
+    {
+     "id": "sanctions-et-sursis",
+     "titre": "Sanctions disciplinaires et sursis"
+    },
+    {
+     "id": "devoir-de-reserve",
+     "titre": "Obéir, se conformer, « devoir de réserve » : ce que dit vraiment le droit"
+    },
+    {
+     "id": "pai-pps",
+     "titre": "PAI et PPS : quelles différences ?"
+    },
+    {
+     "id": "aed-contrat",
+     "titre": "AED : contrat, temps de travail, rémunération"
+    },
+    {
+     "id": "aed-missions",
+     "titre": "AED : vos missions, et rien que vos missions"
+    },
+    {
+     "id": "aesh-contrat",
+     "titre": "AESH : contrat, salaire, mutuelle"
+    }
+   ],
+   "phrases": [],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "statut": "non vérifiée",
+   "detail": "Légifrance refuse les robots : à vérifier à la main"
+  },
+  "eduscol_sursis": {
+   "titre": "Ressource sur les sanctions disciplinaires, fiche n° 2 : le sursis",
+   "url": "https://eduscol.education.gouv.fr/sites/default/files/document/2-le-sursis-90366.pdf",
+   "fiches": [
+    {
+     "id": "sanctions-et-sursis",
+     "titre": "Sanctions disciplinaires et sursis"
+    }
+   ],
+   "phrases": [
+    "001905d5d3",
+    "02458e5bd7",
+    "0402e8fc2b",
+    "0536c46f8c",
+    "054dec9944",
+    "061811dd33",
+    "07e83c43a2",
+    "0cba484765",
+    "0e1d4fe82f",
+    "122b016476",
+    "18f834bfd1",
+    "19ee30cdb9",
+    "1bb28cb028",
+    "1bf0bf6ba3",
+    "1dd8f67203",
+    "1e604207b0",
+    "21bce94f2a",
+    "276f10abe0",
+    "2906b004d5",
+    "378a1a8c1b",
+    "3c5807b47b",
+    "40ad5dbccb",
+    "4235886fc5",
+    "473b2f7b2d",
+    "482f994a69",
+    "48b3654cc0",
+    "4964d4567b",
+    "5a863e2b7f",
+    "5d297535b9",
+    "5dd86894f6",
+    "5e19bc3155",
+    "60fa6e13b0",
+    "619a371ffe",
+    "62455a19e2",
+    "69983df94c",
+    "6ae42f3ca1",
+    "6b3753e523",
+    "6eb99ceff8",
+    "736472de0d",
+    "75522cd5ac",
+    "792e3fcfce",
+    "7d45c4ccf8",
+    "87154078f6",
+    "879bbf7867",
+    "88327a86da",
+    "8a64faa7c0",
+    "8b55adf9ad",
+    "8d87b78eef",
+    "954cc10a86",
+    "97833aab46",
+    "9b076c38d6",
+    "9f1fd2158a",
+    "a13c4b799f",
+    "a1532e43c7",
+    "a1fb04bdd3",
+    "a3a25e5019",
+    "a853bf0dea",
+    "ac5fdf6273",
+    "acd91d73cc",
+    "b04797dfff",
+    "b0ceae775d",
+    "b1fda5a636",
+    "b261051694",
+    "bf9e8d621b",
+    "ca77081637",
+    "d77b0741f2",
+    "d9a844cac4",
+    "dac7e3bc41",
+    "db6d31b2aa",
+    "dccc03b917",
+    "e25a73a7f6",
+    "e7d53c5fec",
+    "ead04fb9f5",
+    "ed7e32a7db",
+    "edc3619eac",
+    "f21bdf222f",
+    "f5ca68182f",
+    "f6bf5a955f",
+    "f9b193729e",
+    "fe092bf0c1"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  },
+  "reunions": {
+   "titre": "Les réunions obligatoires… et celles qui ne le sont pas",
+   "url": "https://lille.snes.edu/",
+   "fiches": [
+    {
+     "id": "reunions-obligatoires",
+     "titre": "Réunions : convoqué·e ou convié·e ? Obligatoire ou non ?"
+    },
+    {
+     "id": "demi-journees-banalisees",
+     "titre": "Demi-journées banalisées, journée de solidarité, journées académiques : qui doit venir ?"
+    },
+    {
+     "id": "formation-cpf",
+     "titre": "Formation continue, CPF, congé de formation"
+    },
+    {
+     "id": "devoirs-communs-examens-blancs",
+     "titre": "Devoirs communs, brevets blancs : obligatoires ?"
+    },
+    {
+     "id": "projet-etablissement",
+     "titre": "Projet d’établissement, contrat d’objectifs, auto-évaluation"
+    },
+    {
+     "id": "stage-syndical",
+     "titre": "Stage de formation syndicale : 12 jours par an"
+    }
+   ],
+   "phrases": [
+    "0669f3f03b",
+    "088dd8f49d",
+    "09e6ce6f97",
+    "0e0fd52074",
+    "120b1f83d7",
+    "1483e00665",
+    "19b6cd4b6f",
+    "1b7f794317",
+    "226cfd9e45",
+    "24ead14c29",
+    "296cfa987f",
+    "3645e74eb1",
+    "3975053bdb",
+    "40ca2b6bd4",
+    "40d3de7fd9",
+    "424705c6b8",
+    "42ba8d3c5b",
+    "4e9fd2c43b",
+    "4ec810bd68",
+    "539ea770e2",
+    "5e47af8843",
+    "6656915a51",
+    "676fc55cc2",
+    "6a54d1bdd4",
+    "6fd729dde8",
+    "71fd2d1797",
+    "734c1b21c8",
+    "7b720fa104",
+    "816b9bad3c",
+    "81f7e0bcd6",
+    "897e1c53d8",
+    "8babbfacb3",
+    "94fa79c188",
+    "97089e2ceb",
+    "99009eb030",
+    "9d5e428286",
+    "a4240b370f",
+    "b36cc6d45e",
+    "bc545c1514",
+    "bf450d83ac",
+    "c40c6b487a",
+    "c487837ba8",
+    "cca52ade4b",
+    "cd56586f4e",
+    "cf4d82a6de",
+    "d5ed5b701b",
+    "e5537a97a7",
+    "e5b6a44e3e",
+    "e789b6ad14",
+    "e79475fa49",
+    "ecaa036a64",
+    "ecd245ced7",
+    "f5cebc32b6",
+    "f94366b501",
+    "fcecb336ed"
+   ],
+   "change_le": null,
+   "changements": [],
+   "ajouts": [],
+   "retraits": 0,
+   "verifie_le": "2026-12-12",
+   "statut": "ok",
+   "detail": "",
+   "instable": false
+  }
+ },
+ "articles": [
+  {
+   "url": "https://www.snes.edu/article/350-postes-de-psyen-de-plus-affectes-en-lycee-qui-va-les-occuper-et-pour-quoi-faire/",
+   "titre": "350 postes de PsyEN de plus, affectés en lycée : qui va les occuper et pour quoi faire ?",
+   "resume": "Pour répondre à la crise lycéenne le ministère propose d’affecter 350 psychologues dans les lycées les plus en difficultés. The post 350 postes de PsyEN de plus, affectés en lycée : qui va les occuper et pour quoi faire ? appeared first on SNES - Syn",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/article/comment-le-snes-fsu-a-fait-evoluer-le-programme-de-physique-chimie-de-cycle-4/",
+   "titre": "Comment le SNES-FSU a fait évoluer le programme de physique-chimie de cycle 4",
+   "resume": "Bientôt seront publiés au BO, les programmes de physique-chimie de cycle 4. Conformément aux revendications du SNES-FSU, les objectifs d’apprentissage sont désormais annuels. Le SNES-FSU a obtenu d’autres avancées : une entrée en application , échelo",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/article/communiques/elections-professionnelles-le-snes-et-la-fsu-toujours-premiers-encore-plus-forts/",
+   "titre": "Élections professionnelles : Le SNES et la FSU toujours premiers, encore plus forts !",
+   "resume": "Le SNES-FSU remercie l'ensemble de celles et ceux qui ont fait porter leur voix sur la FSU. Le SNES et la FSU seront au rendez-vous pour défendre la profession et lutter ensemble pour l'avenir de l'École publique. The post Élections professionnelles ",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "url": "https://www.snes.edu/article/comment-voter/",
+   "titre": "Élections pro : comment voter ?",
+   "resume": "Espace électeur, code de vote...on vous explique tout ! The post Élections pro : comment voter ? appeared first on SNES - Syndicat National des Enseignements de Second degré .",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 5
+    },
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement",
+     "score": 3
+    },
+    {
+     "id": "elections-ca",
+     "titre": "Élections au CA : listes, vote, mandat",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://www.snes.edu/article/communiques/le-snes-fsu-le-snep-fsu-et-le-snuep-fsu-saisissent-le-conseil-detat-pour-defendre-les-droits-et-libertes-fondamentales-des-lyceen-nes/",
+   "titre": "Le SNES-FSU, le SNEP-FSU et le SNUEP-FSU saisissent le Conseil d’État pour défendre les droits et libertés fondamentales des lycéen·nes",
+   "resume": "Communiqué SNES-FSU, SNEP-FSU et SNUEP-FSU The post Le SNES-FSU, le SNEP-FSU et le SNUEP-FSU saisissent le Conseil d’État pour défendre les droits et libertés fondamentales des lycéen·nes appeared first on SNES - Syndicat National des Enseignements d",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/article/plus-que-quelques-heures-pour-voter-fsu/",
+   "titre": "Plus que quelques heures pour voter FSU !",
+   "resume": "Prenez dès maintenant 5 minutes pour voter FSU pour les élu·es qui vont vous représenter et vous défendre pendant 4 ans. Le vote se termine jeudi à 17h (heure de Paris), n'attendez pas ! The post Plus que quelques heures pour voter FSU ! appeared fir",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 4
+    },
+    {
+     "id": "dhg-repartition",
+     "titre": "DHG : la répartition des heures se vote en CA",
+     "score": 3
+    },
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://www.snes.edu/article/journee-de-reflexion-disciplinaire-de-lettres-un-franc-succes/",
+   "titre": "Journée de Réflexion Disciplinaire de Lettres, un franc succès !",
+   "resume": "La Journée de réflexion disciplinaire (JRD) de Lettres qui s’est tenue vendredi 4 décembre a réuni plus de 200 collègues en présentiel et en visio. Cette JRD a encore été l’occasion de partager nos pratiques de professeur·es de Lettres sous l’angle d",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/elections-2026/elections-pros-ouvrez-des-maintenant-votre-espace-electeur/",
+   "titre": "Élections pro : comment ouvrir son espace électeur ?",
+   "resume": "Afin de pouvoir voter vous devez commencer par créer votre espace électeur. The post Élections pro : comment ouvrir son espace électeur ? appeared first on SNES - Syndicat National des Enseignements de Second degré .",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://www.snes.edu/article/9-raisons-de-voter-fsu/",
+   "titre": "9 raisons de voter FSU",
+   "resume": "Jusqu'au 10 décembre à 17h, votez et faites voter FSU ! The post 9 raisons de voter FSU appeared first on SNES - Syndicat National des Enseignements de Second degré .",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement",
+     "score": 3
+    },
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://www.snes.edu/article/pisa-2025-evaluation-de-la-rentree-2026-en-mathematiques-rien-ne-sarrange-changeons-maintenant-de-cap/",
+   "titre": "PISA 2025, évaluation de la rentrée 2026 en mathématiques : rien ne s’arrange, changeons maintenant de cap !",
+   "resume": "La DEPP (Division de l’évaluation, de la prospective et de la performance du ministère de l’Éducation nationale) a publié de premiers éléments sur les résultats de PISA 2025, en français, mathématiques et culture scientifique. Ne pas se tromper de bi",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/EP-2026-Le-SNES-et-la-FSU-incontournables.html",
+   "titre": "EP 2026 : Le SNES et la FSU incontournables !",
+   "resume": "Il a fallu bien souvent faire preuve de détermination et d'obstination pour ques les enseignants, CPE, PSYen, AESH et AED parviennent à voter et à faire voter pour faire entendre leurs voix lors de ces élections. En effet, une nouvelle fois, voter re",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/Tuto-EP2026-Comment-voter-en-quelques-minutes.html",
+   "titre": "Tuto EP2026 - Comment voter... en quelques minutes ?",
+   "resume": "Voter ne prendra que quelques minutes ! Quelques minutes pour désigner celles et ceux qui vous représenteront et agiront pendant quatre ans pour défendre nos métiers, nos salaires et nos conditions de travail. Quelques minutes pour envoyer à l'actuel",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 6
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Tuto-Comment-consulter-sa-messagerie-professionnelle-6613.html",
+   "titre": "Tuto - Comment consulter sa messagerie professionnelle ?",
+   "resume": "Pour pouvoir voter aux élections professionnelles 2026, il faut avoir accès à sa boite mail professionnelle, en @ac-lille.fr ! On vous dit tout... C'est par cette adresse professionnelle (en @ac-lille.fr) que le ministère et l'académie ont envoyé un ",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Stages-DHG-TRMD-rentree-2027-du-Snes-FSU-Il-faut-faire-vite.html",
+   "titre": "Stages DHG/TRMD rentrée 2027 du Snes-FSU ... Il faut faire vite !",
+   "resume": "Ces dates sont données sous réserve du calendrier budgétaire : comme ces 2 dernières années, elles pourront être modifiées. Elles permettent néanmoins de transmettre d'ores-et-déjà la demande de stage à la rectrice. Nous conseillons aux collègues qui",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "stage-syndical",
+     "titre": "Stage de formation syndicale : 12 jours par an",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Mutations-inter-academiques-2027-Les-infos-les-stages-et-les-perm-du-SNES-FSU.html",
+   "titre": "Mutations inter-académiques 2027 - Les infos, les stages et les perm du SNES FSU !",
+   "resume": "Article en constante évolution, merci de le consulter régulièrement !",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "mutations-inter-2027",
+     "titre": "Mutations 2027 : la phase inter",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Demande-de-temps-partiels-Rentree-2026.html",
+   "titre": "Demande de temps partiels - Rentrée 2027",
+   "resume": "Attention : les demandes sont à faire parvenir pour le 18 décembre 2026.",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "arret-maladie",
+     "titre": "Arrêt maladie et temps partiel thérapeutique",
+     "score": 4
+    },
+    {
+     "id": "temps-partiel-disponibilite",
+     "titre": "Temps partiel et disponibilité",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Notre-bilan-academique-PSY-EN-EDO-5-bonnes-raisons-de-voter-FSU.html",
+   "titre": "Notre bilan académique : PSY-EN EDO, 5 bonnes raisons de voter FSU !",
+   "resume": "",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/Des-elu-es-de-terrain-engage-es-au-quotidien-pour-les-personnels-et-les-eleves.html",
+   "titre": "Des élu·es de terrain, engagé.es au quotidien pour les personnels et les élèves",
+   "resume": "Du 3 au 10 décembre 2026, chaque voix compte ! En prenant 4 minutes, vous voterez pour être défendus et représentés pendant 4 ans.",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/Elections-professionnelles-2026-je-vote-FSU.html",
+   "titre": "Élections professionnelles 2026 : je vote FSU !",
+   "resume": "Accès au site national réservé aux élections professionnelles 2026",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 6
+    },
+    {
+     "id": "elections-ca",
+     "titre": "Élections au CA : listes, vote, mandat",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Forfait-mobilites-durables-2026-toutes-les-infos.html",
+   "titre": "Forfait mobilités durables 2026 : toutes les infos !",
+   "resume": "Qui peut en faire la demande ? A quelles conditions ? Les agents stagiaires, titulaires ou contractuels, sauf si : vous bénéficiez d'un logement ou d'un véhicule de fonction vous bénéficiez d'un transport gratuit fourni par l'employeur vous êtes en s",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-12",
+   "fiches": [
+    {
+     "id": "frais-de-deplacement",
+     "titre": "Frais de déplacement et trajets domicile-travail",
+     "score": 5
+    }
+   ]
+  }
+ ],
+ "anciennes": []
+}
