@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-12 20:59",
+ "verifie_le": "2026-12-13 20:24",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -120,17 +120,14 @@
     }
    ],
    "phrases": [
-    "02cdfaaefc",
     "05b513df36",
     "096808a2db",
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
     "42d6a4b6ba",
-    "6038600016",
     "623177c4a4",
     "661ed8ec3e",
-    "721a1bac92",
     "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
@@ -138,6 +135,7 @@
     "8e9bb039a7",
     "9a5d4b6105",
     "a0994566ba",
+    "a16913c158",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
@@ -147,13 +145,18 @@
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Communiqué SNES-FSU, SNEP-FSU et SNUEP-FSU"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "memo_tzr": {
@@ -187,7 +190,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -292,7 +295,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -319,17 +322,14 @@
     }
    ],
    "phrases": [
-    "02cdfaaefc",
     "05b513df36",
     "096808a2db",
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
     "42d6a4b6ba",
-    "6038600016",
     "623177c4a4",
     "661ed8ec3e",
-    "721a1bac92",
     "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
@@ -337,6 +337,7 @@
     "8e9bb039a7",
     "9a5d4b6105",
     "a0994566ba",
+    "a16913c158",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
@@ -346,13 +347,18 @@
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Communiqué SNES-FSU, SNEP-FSU et SNUEP-FSU"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "continuite": {
@@ -365,17 +371,14 @@
     }
    ],
    "phrases": [
-    "02cdfaaefc",
     "05b513df36",
     "096808a2db",
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
     "42d6a4b6ba",
-    "6038600016",
     "623177c4a4",
     "661ed8ec3e",
-    "721a1bac92",
     "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
@@ -383,6 +386,7 @@
     "8e9bb039a7",
     "9a5d4b6105",
     "a0994566ba",
+    "a16913c158",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
@@ -392,13 +396,18 @@
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Communiqué SNES-FSU, SNEP-FSU et SNUEP-FSU"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "obeissance": {
@@ -411,17 +420,14 @@
     }
    ],
    "phrases": [
-    "02cdfaaefc",
     "05b513df36",
     "096808a2db",
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
     "42d6a4b6ba",
-    "6038600016",
     "623177c4a4",
     "661ed8ec3e",
-    "721a1bac92",
     "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
@@ -429,6 +435,7 @@
     "8e9bb039a7",
     "9a5d4b6105",
     "a0994566ba",
+    "a16913c158",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
@@ -438,13 +445,18 @@
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Communiqué SNES-FSU, SNEP-FSU et SNUEP-FSU"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "s3_lille": {
@@ -493,15 +505,15 @@
     "24ead14c29",
     "296cfa987f",
     "3645e74eb1",
+    "371b4d7c6a",
     "3975053bdb",
     "40ca2b6bd4",
     "40d3de7fd9",
     "424705c6b8",
     "42ba8d3c5b",
-    "4e9fd2c43b",
     "4ec810bd68",
     "539ea770e2",
-    "5e47af8843",
+    "62df787969",
     "6656915a51",
     "676fc55cc2",
     "6a54d1bdd4",
@@ -514,7 +526,6 @@
     "897e1c53d8",
     "8babbfacb3",
     "94fa79c188",
-    "97089e2ceb",
     "99009eb030",
     "9d5e428286",
     "a4240b370f",
@@ -537,13 +548,19 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Il a fallu bien souvent faire preuve de détermination et d’obstination pour (…)",
+    "À l’issue de ces élections professionnelles, le SNES, avec la FSU, sort (…)"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 2,
    "instable": false
   },
   "aed": {
@@ -621,7 +638,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -708,7 +725,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1386,7 +1403,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1506,7 +1523,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1543,7 +1560,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1565,7 +1582,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1638,7 +1655,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1665,7 +1682,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1805,7 +1822,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1925,7 +1942,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1951,7 +1968,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2000,7 +2017,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2027,7 +2044,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2083,7 +2100,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2104,7 +2121,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2134,7 +2151,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2165,7 +2182,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2192,7 +2209,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2226,7 +2243,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2257,7 +2274,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2284,7 +2301,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2314,7 +2331,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2405,7 +2422,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2610,7 +2627,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2795,7 +2812,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2842,15 +2859,15 @@
     "24ead14c29",
     "296cfa987f",
     "3645e74eb1",
+    "371b4d7c6a",
     "3975053bdb",
     "40ca2b6bd4",
     "40d3de7fd9",
     "424705c6b8",
     "42ba8d3c5b",
-    "4e9fd2c43b",
     "4ec810bd68",
     "539ea770e2",
-    "5e47af8843",
+    "62df787969",
     "6656915a51",
     "676fc55cc2",
     "6a54d1bdd4",
@@ -2863,7 +2880,6 @@
     "897e1c53d8",
     "8babbfacb3",
     "94fa79c188",
-    "97089e2ceb",
     "99009eb030",
     "9d5e428286",
     "a4240b370f",
@@ -2886,17 +2902,37 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-12",
+   "change_le": "2026-12-13",
+   "changements": [
+    "2026-12-13"
+   ],
+   "ajouts": [
+    "Il a fallu bien souvent faire preuve de détermination et d’obstination pour (…)",
+    "À l’issue de ces élections professionnelles, le SNES, avec la FSU, sort (…)"
+   ],
+   "retraits": 3,
+   "verifie_le": "2026-12-13",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 2,
    "instable": false
   }
  },
  "articles": [
+  {
+   "url": "https://lille.snes.edu/Elections-professionnelles-Le-SNES-et-la-FSU-toujours-premiers-encore-plus.html",
+   "titre": "Élections professionnelles : Le SNES et la FSU toujours premiers, encore plus forts !",
+   "resume": "À l'issue de ces élections professionnelles, le SNES, avec la FSU, sort largement en tête avec 143 458 voix, en progression de près de 6 000 voix par rapport à 2022 au CSA ministériel, élection où la FSU avait perdu des voix. Aucune autre organisatio",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-13",
+   "fiches": [
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 4
+    }
+   ]
+  },
   {
    "url": "https://www.snes.edu/article/350-postes-de-psyen-de-plus-affectes-en-lycee-qui-va-les-occuper-et-pour-quoi-faire/",
    "titre": "350 postes de PsyEN de plus, affectés en lycée : qui va les occuper et pour quoi faire ?",
