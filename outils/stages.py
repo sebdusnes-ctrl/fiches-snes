@@ -38,6 +38,7 @@ MOIS = {m: i for i, m in enumerate(
      "septembre", "octobre", "novembre", "décembre"], 1)}
 JOURS = {"lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"}
 RE_DATE = re.compile(r"(\d{1,2})(?:er)?\s+(" + "|".join(MOIS) + r")\s+(\d{4})", re.I)
+RE_DATE_SANS_ANNEE = re.compile(r"(\d{1,2})(?:er)?\s+(" + "|".join(MOIS) + r")$", re.I)
 RE_HEURES = re.compile(r"\d{1,2}\s*h(?:\s*\d{2})?\s*[-–]\s*\d{1,2}\s*h(?:\s*\d{2})?", re.I)
 TIRET = "—"
 # Affiche annuelle des stages, liée depuis PAGE (ex. IMG/pdf/stages_26-27_maj.pdf).
@@ -80,11 +81,18 @@ def decoder(octets):
 
 
 def date_iso(texte):
+    """« 18 décembre 2026 » ; sans l'année (« 18 décembre », légende de la page du SNES-FSU Lille),
+    celle de l'année scolaire de PAGE : septembre-décembre la 1re, janvier-août la 2de."""
     m = RE_DATE.search(texte)
+    if m:
+        j, mois, a = int(m.group(1)), MOIS[m.group(2).lower()], int(m.group(3))
+        return dt.date(a, mois, j).isoformat()
+    m = RE_DATE_SANS_ANNEE.match(texte.strip())
     if not m:
         return None
-    j, mois, a = int(m.group(1)), MOIS[m.group(2).lower()], int(m.group(3))
-    return dt.date(a, mois, j).isoformat()
+    j, mois = int(m.group(1)), MOIS[m.group(2).lower()]
+    debut = int(re.search(r"(20\d\d)-20\d\d", PAGE).group(1))
+    return dt.date(debut if mois >= 8 else debut + 1, mois, j).isoformat()
 
 
 def texte_brut(fragment):
@@ -179,7 +187,7 @@ def nature(l):
         return "separateur"
     if l.lower() in JOURS:
         return "jour"
-    if RE_DATE.search(l):
+    if RE_DATE.search(l) or RE_DATE_SANS_ANNEE.match(l.strip()):
         return "date"
     if RE_HEURES.search(l):
         return "heures"
@@ -344,10 +352,10 @@ def fusionner(stages, s3):
         ville = s["lieu"].split(" · ")[0].strip().upper()
         # Ville du tableau dans le lieu de la page, actuel ou barré (le tableau a parfois encore l'ancien lieu).
         avec_ville = [x for x in candidats if ville and ville in f"{x['lieu']} {x['lieu_barre']}".upper()]
-        # Seul stage de la page ce jour-là, mais dans une autre ville : il faut au moins un mot du titre en commun
+        # Pas la même ville (stage déplacé) : le même jour, un seul stage de la page avec un mot du titre en commun
         # (le « Stage collège » de Lens n'est pas le « Stage lycée » de Lille du même jour).
-        seul = candidats[0] if len(candidats) == 1 and mots(s["titre"]) & mots(candidats[0]["titre"]) else None
-        x = avec_ville[0] if avec_ville else seul
+        meme_titre = [x for x in candidats if mots(s["titre"]) & mots(x["titre"])]
+        x = avec_ville[0] if avec_ville else (meme_titre[0] if len(meme_titre) == 1 else None)
         if x:
             s.update(programme=x["programme"], date_initiale=x["date_initiale"],
                      lieu_barre=x["lieu_barre"], reporte=x["reporte"])
