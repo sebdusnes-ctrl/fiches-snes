@@ -45,6 +45,7 @@
         {% if s.lieu_barre %}<del>{{ s.lieu_barre }}</del><br>{% endif %}
         {{ s.lieu or ("À venir" if s.prevu else "—") }}
         {% if "à définir" in s.lieu %}<br><span class="badge info">Lieu à définir</span>{% elif s.lieu_barre %}<br><span class="badge info">Lieu modifié</span>{% endif %}
+        {% if s.lieu_autre %}<br><span class="badge proche">Lieux différents</span><br><small>Page du SNES-FSU Lille : {{ s.lieu_autre }}</small>{% endif %}
       </span>
       <span class="c-statut" role="cell">
         <span class="badge {{ s.statut }}">{{ s.statut_libelle }}</span>

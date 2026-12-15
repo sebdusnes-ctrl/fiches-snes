@@ -342,15 +342,38 @@ def fusionner(stages, s3):
     for s in stages:
         candidats = [x for x in s3 if s["date"] and s["date"] in (x["date"], x["date_initiale"])]
         ville = s["lieu"].split(" · ")[0].strip().upper()
-        avec_ville = [x for x in candidats if ville and ville in x["lieu"].upper()]
-        x = avec_ville[0] if avec_ville else (candidats[0] if len(candidats) == 1 else None)
+        # Ville du tableau dans le lieu de la page, actuel ou barré (le tableau a parfois encore l'ancien lieu).
+        avec_ville = [x for x in candidats if ville and ville in f"{x['lieu']} {x['lieu_barre']}".upper()]
+        # Seul stage de la page ce jour-là, mais dans une autre ville : il faut au moins un mot du titre en commun
+        # (le « Stage collège » de Lens n'est pas le « Stage lycée » de Lille du même jour).
+        seul = candidats[0] if len(candidats) == 1 and mots(s["titre"]) & mots(candidats[0]["titre"]) else None
+        x = avec_ville[0] if avec_ville else seul
         if x:
             s.update(programme=x["programme"], date_initiale=x["date_initiale"],
                      lieu_barre=x["lieu_barre"], reporte=x["reporte"])
-            # Changement de lieu barré sur la page du SNES-FSU Lille : elle est plus à jour que le tableau.
-            if x["lieu_barre"] and x["lieu"] and "définir" not in s["lieu"].lower():
-                s["lieu"] = x["lieu"]
+            # La page du SNES-FSU Lille est souvent plus à jour que le tableau : son lieu l'emporte s'il est
+            # précis et que celui du tableau ne l'est pas (ou qu'elle barre l'ancien lieu). Deux lieux précis
+            # différents : on garde le tableau (source officielle) et on note l'autre (« lieu_autre »).
+            if x["lieu"] and not lieu_vague(x["lieu"]):
+                if x["lieu_barre"] or lieu_vague(s["lieu"]):
+                    s["lieu"] = x["lieu"]
+                elif not meme_lieu(s["lieu"], x["lieu"]):
+                    s["lieu_autre"] = x["lieu"]
     return stages
+
+
+def lieu_vague(lieu):
+    """« LENS · Lieu à confirmer », « MONTREUIL » (ville seule) : lieu pas encore fixé."""
+    return bool(re.search(r"(?i)à (?:définir|confirmer|préciser)", lieu)) or " · " not in lieu
+
+
+def meme_lieu(a, b):
+    """Même établissement écrit autrement (« Lycée Léonard de Vinci » / « Lycée HQE De Vinci »)."""
+    def mots_etab(l):
+        etab = l.split(" · ", 1)[-1]
+        t = unicodedata.normalize("NFKD", etab.lower()).encode("ascii", "ignore").decode()
+        return set(re.findall(r"[a-z]{4,}", t)) - {"lycee", "college", "siege", "snes", "visio", "salle"}
+    return bool(mots_etab(a) & mots_etab(b))
 
 
 # --- Journal -----------------------------------------------------------------

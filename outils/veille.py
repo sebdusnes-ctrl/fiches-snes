@@ -207,6 +207,25 @@ def fiches_anciennes(fiches, jour):
     return sorted(res, key=lambda x: -x["jours"])
 
 
+def stages_a_voir(jour):
+    """Stages à venir dont le lieu ou la date vient de changer (journal du relevé, 14 derniers jours), ou dont
+    les deux sources donnent des lieux précis différents (tableau d'inscription / page du SNES-FSU Lille)."""
+    f = RACINE / "contenu" / "stages.json"
+    if not f.exists():
+        return []
+    d = json.loads(f.read_text(encoding="utf-8"))
+    a_venir = {s["id"]: s for s in d.get("stages", []) if (s.get("date") or "9999") >= jour}
+    limite = (dt.date.fromisoformat(jour) - dt.timedelta(days=14)).isoformat()
+    res = [{"cle": f"{e['id']}:{e['jour']}:{e['type']}", "stage": e["stage"], "date": a_venir[e["id"]].get("date"),
+            "quoi": e["changement"], "jour": e["jour"]}
+           for e in d.get("journal", []) if e["jour"] >= limite and e["type"] in ("lieu", "date", "nouveau")
+           and e["id"] in a_venir]
+    res += [{"cle": f"{s['id']}:ecart:{s['lieu_autre']}", "stage": s["titre"], "date": s.get("date"), "jour": jour,
+             "quoi": f"lieux différents : tableau « {s['lieu']} », page du SNES-FSU Lille « {s['lieu_autre']} »"}
+            for s in a_venir.values() if s.get("lieu_autre")]
+    return res
+
+
 def main():
     jour = dt.date.today().isoformat()
     config = yaml.safe_load((RACINE / "config.yaml").read_text(encoding="utf-8"))
@@ -220,6 +239,7 @@ def main():
         "sources": sources,
         "articles": lire_flux(ancien.get("articles", []), fiches, jour),
         "anciennes": fiches_anciennes(fiches, jour),
+        "stages": stages_a_voir(jour),
     }
     SORTIE.write_text(json.dumps(donnees, ensure_ascii=False, indent=1), encoding="utf-8")
     nb = {s: sum(1 for v in sources.values() if v["statut"] == s) for s in ("ok", "redirigée", "erreur", "injoignable", "vide", "non vérifiée")}
