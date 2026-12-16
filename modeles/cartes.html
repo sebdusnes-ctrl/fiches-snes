@@ -13,7 +13,7 @@
     <img class="c-logo" src="static/snes_lille.png" alt="SNES-FSU Lille">
     {% include "bande.html" %}
     <p class="c-section">Section SNES-FSU</p>
-    <p class="c-college">Collège Joséphine Baker</p>
+    <p class="c-college">{{ config.college }}</p>
     <p class="c-accroche">Vos droits, vos obligations, en clair</p>
     <div class="c-qr">{{ qr|safe }}</div>
     <p class="c-flashez">Flashez : {{ nb_fiches }} fiches pratiques</p>
@@ -23,6 +23,6 @@
   {% endfor %}
 </div>
 <p class="visuel-aide">4 cartes A6 sur une feuille A4, à découper : <button type="button" onclick="window.print()">Imprimer</button>
-  <a href="static/visuels/cartes.pdf">PDF</a> · <a href="affiche.html">Affiche A4</a></p>
+  {% if config.pdf_visuels %}<a href="static/visuels/cartes.pdf">PDF</a> · {% endif %}<a href="affiche.html">Affiche A4</a></p>
 </body>
 </html>

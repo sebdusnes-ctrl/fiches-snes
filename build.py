@@ -2,11 +2,13 @@
 
 Usage : python build.py
 Contenu : config.yaml + contenu/*.yaml (un fichier par thème).
+Variable d'environnement SITE_S1 : construit le site d'une autre section dans ce dossier (voir surcouche_s1.py).
 """
 import datetime as dt
 import hashlib
 import json
 import html
+import os
 import re
 import shutil
 import sys
@@ -16,8 +18,12 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader
 
+import surcouche_s1 as S1
+
 RACINE = Path(__file__).parent
-SORTIE = RACINE / "docs"
+SITE = Path(os.environ["SITE_S1"]).resolve() if os.environ.get("SITE_S1") else None
+LOCAL = SITE or RACINE   # ce qui appartient au site construit : docs/, HIS, suivi des fiches
+SORTIE = LOCAL / "docs"
 
 
 # --- Mise en forme du texte des fiches -------------------------------------
@@ -82,6 +88,9 @@ def charger():
     config = yaml.safe_load((RACINE / "config.yaml").read_text(encoding="utf-8"))
     # Textes généraux (titres, accroche, intros), modifiables depuis l'espace admin.
     textes = yaml.safe_load((RACINE / "contenu" / "textes" / "site.yaml").read_text(encoding="utf-8")) or {}
+    alertes = config["alertes"] = []
+    if SITE:
+        S1.regler(config, textes, SITE, alertes)
     config.setdefault("contact", {})["permanence"] = textes.pop("permanence", "")
     config.update({k: textes[k] for k in ("titre_site", "section", "accroche", "esprit") if k in textes})
     config["textes"] = textes
@@ -99,6 +108,8 @@ def charger():
     liste.setdefault("statuts", [])
     liste.setdefault("domaines_refuses", [])
 
+    # Chez une autre section, la liste de diffusion est facultative : sans elle, aucun lien vers l'inscription.
+    config["inscription_ouverte"] = bool(liste["url"]) or not SITE
     themes, ids, erreurs = [], set(), []
     for fichier in sorted((RACINE / "contenu").glob("*.yaml")):
         data = yaml.safe_load(fichier.read_text(encoding="utf-8"))
@@ -118,6 +129,11 @@ def charger():
                     erreurs.append(f"{fichier.name} : source inconnue « {s.get('doc')} » ({f.get('id')})")
             f["theme"] = theme
         themes.append(theme)
+    if SITE:
+        config["fiches_communes"] = [{"titre": t["titre"], "fiches": [{"id": f["id"], "titre": f["titre"]} for f in t["fiches"]]}
+                                     for t in themes]
+        S1.adapter(config, themes, SITE, alertes)
+        ids = {f["id"] for t in themes for f in t["fiches"]}
     # Les liens [texte](fiche:id) doivent viser une fiche existante.
     for theme in themes:
         for f in theme["fiches"]:
@@ -227,8 +243,9 @@ def preparer_stages(aujourdhui):
 
 # --- Fiches modifiées (contenu/suivi_fiches.json) -------------------------------
 
-SUIVI = RACINE / "contenu" / "suivi_fiches.json"
-CHAMPS_SUIVIS = ("titre", "resume", "a_jour", "en_bref", "textes", "agir", "snes", "liens", "source", "maj_note")
+SUIVI = LOCAL / "contenu" / "suivi_fiches.json"
+CHAMPS_SUIVIS = ("titre", "resume", "a_jour", "en_bref", "textes", "agir", "snes", "liens", "source", "maj_note",
+                 "local")
 
 
 def suivre_modifications(themes, aujourdhui, jours):
@@ -275,12 +292,16 @@ def jour_mois(texte, erreurs, titre):
     return None
 
 
-def preparer_echeances(par_id, aujourdhui):
+def preparer_echeances(par_id, aujourdhui, alertes=None):
     """Échéances en cours, avec leurs fiches. Une période peut chevaucher deux années."""
     if not CALENDRIER.exists():
         return []
     erreurs, actives = [], []
-    for e in (yaml.safe_load(CALENDRIER.read_text(encoding="utf-8")) or {}).get("echeances") or []:
+    echeances = (yaml.safe_load(CALENDRIER.read_text(encoding="utf-8")) or {}).get("echeances") or []
+    if SITE:  # les fiches masquées par la section quittent aussi le calendrier commun
+        echeances = S1.echeances_locales(SITE, par_id, alertes) + [
+            dict(e, fiches=[i for i in e.get("fiches") or [] if i in par_id]) for e in echeances]
+    for e in echeances:
         titre = e.get("titre") or "?"
         du, au = jour_mois(e.get("du"), erreurs, titre), jour_mois(e.get("au"), erreurs, titre)
         inconnues = [i for i in e.get("fiches") or [] if i not in par_id]
@@ -306,7 +327,7 @@ def preparer_echeances(par_id, aujourdhui):
 def preparer_his(aujourdhui, jours_annulee=7):
     """HIS à venir, de la plus proche à la plus lointaine. Une HIS annulée reste affichée (barrée)
     jours_annulee jours après son annulation (annulee_le, noté par outils/his_entretien.py)."""
-    fichier = RACINE / "contenu" / "his" / "his.yaml"
+    fichier = LOCAL / "contenu" / "his" / "his.yaml"
     if not fichier.exists():
         return []
     liste = []
@@ -396,6 +417,8 @@ def config_admin(config, themes):
                  "default": True},
                 # Rempli par le robot à l'annulation (affichage limité dans le temps) : à conserver.
                 {"name": "annulee_le", "label": "Annulée le (automatique)", "widget": "hidden", "required": False}]}]}]}
+    if SITE:
+        return S1.config_admin(config, config["fiches_communes"], his)
     def champ(nom, libelle, widget="string", aide=""):
         return {"name": nom, "label": libelle, "widget": widget, "hint": aide, "required": False}
     textes = {"name": "textes", "label": "Textes du site", "files": [{
@@ -473,7 +496,7 @@ def construire():
     retirees = set(config.get("fiches_retirees") or [])
     en_ligne = {f.stem for f in (SORTIE / "fiches").glob("*.html")} if SORTIE.exists() else set()
     disparues = sorted(en_ligne - ids - retirees)
-    if disparues:
+    if disparues and not SITE:  # un S1 masque une fiche volontairement, ou suit un retrait déjà contrôlé ici
         sys.exit("Fiche(s) en ligne absente(s) du contenu : " + ", ".join(disparues) +
                  "\n  Suppression voulue ? Ajoutez l'identifiant à « fiches_retirees » dans config.yaml."
                  "\n  Sinon, rétablissez la fiche (historique GitHub).")
@@ -482,7 +505,8 @@ def construire():
         shutil.rmtree(SORTIE)
     (SORTIE / "fiches").mkdir(parents=True)
     (SORTIE / "qr").mkdir()
-    shutil.copytree(RACINE / "static", SORTIE / "static")
+    # static/visuels : PDF et PNG au nom de notre collège, jamais copiés chez une autre section.
+    shutil.copytree(RACINE / "static", SORTIE / "static", ignore=shutil.ignore_patterns("visuels") if SITE else None)
     (SORTIE / ".nojekyll").write_text("", encoding="utf-8")
 
     # Empreinte des fichiers statiques : change à chaque modification, ce qui
@@ -501,7 +525,7 @@ def construire():
     suivre_modifications(themes, aujourdhui, int(config.get("maj_signalee_jours", 30)))
     stages = preparer_stages(aujourdhui)
     page = env.get_template("index.html").render(
-        racine="", url_page=url, une=une, avec_stages=bool(stages), echeances=preparer_echeances(par_id, aujourdhui),
+        racine="", url_page=url, une=une, avec_stages=bool(stages), echeances=preparer_echeances(par_id, aujourdhui, config["alertes"]),
         his=preparer_his(aujourdhui, int((config.get("his") or {}).get("annulee_affichee_jours", 7))), **commun)
     (SORTIE / "index.html").write_text(page, encoding="utf-8")
 
@@ -517,18 +541,22 @@ def construire():
     # Visuels à imprimer ou partager (affiche A4, cartes A6, image carrée) ; leurs PDF et PNG
     # sont produits par outils/visuels.py dans static/visuels/.
     qr_accueil = qr_svg(url)
-    qr_inscription = qr_svg(f"{url}inscription.html" if url else "")
+    qr_inscription = qr_svg(f"{url}inscription.html" if url and config["inscription_ouverte"] else "")
     for modele in ("affiche.html", "cartes.html", "visuel-carre.html", "casiers.html"):
         page = env.get_template(modele).render(
             racine="", url_page=url, qr=qr_accueil, qr_inscription=qr_inscription, **commun)
         (SORTIE / modele).write_text(page, encoding="utf-8")
     if url:
         qr_png(url, SORTIE / "qr" / "accueil.png")
-        qr_png(f"{url}inscription.html", SORTIE / "qr" / "inscription.png")
+        if config["inscription_ouverte"]:
+            qr_png(f"{url}inscription.html", SORTIE / "qr" / "inscription.png")
 
-    page = env.get_template("inscription.html").render(
-        racine="", url_page=f"{url}inscription.html" if url else "", **commun)
-    (SORTIE / "inscription.html").write_text(page, encoding="utf-8")
+    if config["inscription_ouverte"]:
+        page = env.get_template("inscription.html").render(
+            racine="", url_page=f"{url}inscription.html" if url else "", **commun)
+        (SORTIE / "inscription.html").write_text(page, encoding="utf-8")
+    if not SITE:  # tutoriel « le site de votre section » (outils/tuto_s1.py), hébergé ici seulement
+        shutil.copytree(RACINE / "tuto", SORTIE / "tuto-s1")
 
     if stages:
         page = env.get_template("stages.html").render(
@@ -537,11 +565,17 @@ def construire():
         (SORTIE / "stages.html").write_text(page, encoding="utf-8")
 
     construire_admin(config, themes)
+    if SITE:
+        (SORTIE / "controle.html").write_text(env.get_template("controle.html").render(
+            racine="", lignes=S1.controles(config, config["alertes"]), fait_le=date_fr(aujourdhui, jour=False), **commun),
+            encoding="utf-8")
+        S1.script_google(config, RACINE, SITE)
 
     print(f"{commun['nb_fiches']} fiches, {len(themes)} thèmes → {SORTIE}"
           + (f" ; {len(stages['liste'])} stages" if stages else ""))
     if not url:
         print("⚠ url_site vide dans config.yaml : QR codes non générés.")
+    return config
 
 
 if __name__ == "__main__":

@@ -96,6 +96,17 @@ qui refusent les robots) et signale celles dont le texte a changé ou qui sont m
 il rapproche aussi les nouveaux articles de snes.edu et lille.snes.edu des fiches, et liste les fiches non modifiées
 depuis un an. Le résultat s'affiche dans la page « Veille des fiches » du portail SNES.
 
+## Sites d'autres sections (S1)
+
+Le dépôt modèle `site-s1-modele` (en local : `C:\Projets\Site_S1_Modele`) se copie par « Use this template ». Il ne contient que
+les réglages et contenus propres au S1 ; chaque matin, son workflow récupère **la branche main de ce dépôt-ci** et lance
+`outils/s1.py`. Toute modification des fiches, des modèles ou de `build.py` arrive donc chez toutes les sections.
+
+- `surcouche_s1.py` : réglages, adaptations de fiches, fiches locales, page `controle.html`, admin du S1.
+- **Avant de pousser une modification du programme ou des modèles : `python tests/test_s1.py`** (vérifie aussi qu'aucun
+  contact ou lien de notre section ne passe chez les autres).
+- Tutoriel : `tuto/index.html`, puis `python outils/tuto_s1.py` pour le PDF. En ligne : `tuto-s1/`.
+
 ## Liste de diffusion (HIS, stages)
 
 Page `inscription.html` (facultative), feuille Google et envois Gmail : installation et usage dans

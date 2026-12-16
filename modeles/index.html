@@ -3,7 +3,7 @@
 {% block contenu %}
 <section class="intro">
   <h1>{{ config.accroche }}</h1>
-  <p class="intro-meta">{{ nb_fiches }} fiches · {{ themes|length }} thèmes · <a href="inscription.html">Recevoir les infos par courriel</a></p>
+  <p class="intro-meta">{{ nb_fiches }} fiches · {{ themes|length }} thèmes{% if config.inscription_ouverte %} · <a href="inscription.html">Recevoir les infos par courriel</a>{% endif %}</p>
   {% if echeances %}
   <section class="echeances" aria-labelledby="echeances-titre">
     <h2 id="echeances-titre">En ce moment</h2>

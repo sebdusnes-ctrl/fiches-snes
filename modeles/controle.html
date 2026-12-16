@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titre %}Contrôle du site · {{ config.titre_site }}{% endblock %}
+{% block contenu %}
+<section>
+  <nav class="fil" aria-label="Fil d’Ariane"><a href="index.html">← Accueil</a></nav>
+  <h1>Contrôle du site</h1>
+  <p>Pour la section : ce qui est en place et ce qui reste à faire. Vérifié le {{ fait_le }}.</p>
+  <ul class="controle">
+    {% for etat, titre, detail in lignes %}
+    <li class="{{ etat }}"><strong>{{ {"ok": "✓", "faire": "À faire :", "option": "Facultatif :", "alerte": "⚠"}[etat] }} {{ titre }}</strong><br>{{ detail }}</li>
+    {% endfor %}
+  </ul>
+  <p><a class="bouton-ecrire" href="admin/">Ouvrir l’espace admin</a></p>
+  <p>À imprimer : <a href="affiche.html">affiche A4</a> · <a href="cartes.html">cartes A6</a> · <a href="casiers.html">étiquettes pour les casiers</a></p>
+</section>
+{% endblock %}

@@ -8,6 +8,6 @@
 </head>
 <body class="visuel">
 {% include "etiquette.html" %}
-<p class="visuel-aide">Image (messages, casiers) : <a href="static/visuels/qr-college-baker.png" download>télécharger le PNG</a> · <a href="casiers.html">2 étiquettes sur une feuille A4</a> · <a href="affiche.html">Affiche A4</a> · <a href="cartes.html">Cartes A6</a></p>
+<p class="visuel-aide">Image (messages, casiers) : {% if config.pdf_visuels %}<a href="static/visuels/qr-college-baker.png" download>télécharger le PNG</a> · {% endif %}<a href="casiers.html">2 étiquettes sur une feuille A4</a> · <a href="affiche.html">Affiche A4</a> · <a href="cartes.html">Cartes A6</a></p>
 </body>
 </html>

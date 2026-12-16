@@ -11,6 +11,6 @@
   {% include "etiquette.html" %}
   {% include "etiquette.html" %}
 </div>
-<p class="visuel-aide">2 étiquettes sur une feuille A4, à découper : <button type="button" onclick="window.print()">Imprimer</button> <a href="static/visuels/casiers.pdf">PDF</a> · <a href="visuel-carre.html">Image seule</a></p>
+<p class="visuel-aide">2 étiquettes sur une feuille A4, à découper : <button type="button" onclick="window.print()">Imprimer</button> {% if config.pdf_visuels %}<a href="static/visuels/casiers.pdf">PDF</a> · {% endif %}<a href="visuel-carre.html">Image seule</a></p>
 </body>
 </html>

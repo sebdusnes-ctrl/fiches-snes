@@ -11,7 +11,7 @@
   <img class="aff-logo" src="static/snes_lille.png" alt="SNES-FSU Lille">
   {% include "bande.html" %}
   <p class="aff-section">Section SNES-FSU</p>
-  <p class="aff-college">Collège Joséphine Baker</p>
+  <p class="aff-college">{{ config.college }}</p>
   <p class="etoiles" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span><span>✦</span></p>
   <p class="aff-accroche">Vos droits, vos obligations, en clair</p>
   <div class="aff-qr-cadre">
@@ -28,13 +28,13 @@
   <div class="aff-bas">
     {% if qr_inscription %}<div class="aff-qr-petit">{{ qr_inscription|safe }}</div>{% endif %}
     <div>
-      <p><strong>Recevoir les infos de la section par courriel</strong> (HIS, stages) : inscription facultative, adhérent·e ou non.</p>
+      {% if config.inscription_ouverte %}<p><strong>Recevoir les infos de la section par courriel</strong> (HIS, stages) : inscription facultative, adhérent·e ou non.</p>{% endif %}
       {% if config.contact.mailto %}<p>Écrire à la section : {{ config.contact.courriels|join(" · ") }}</p>{% endif %}
       {% if config.contact.permanence %}<p>{{ config.contact.permanence }}</p>{% endif %}
     </div>
   </div>
 </div>
 <p class="visuel-aide">Affiche A4 : <button type="button" onclick="window.print()">Imprimer</button>
-  <a href="static/visuels/affiche.pdf">PDF</a> · <a href="cartes.html">Cartes A6 à découper</a> · <a href="casiers.html">Étiquettes casiers (2 par A4)</a> · <a href="visuel-carre.html">Image à partager</a></p>
+  {% if config.pdf_visuels %}<a href="static/visuels/affiche.pdf">PDF</a> · {% endif %}<a href="cartes.html">Cartes A6 à découper</a> · <a href="casiers.html">Étiquettes casiers (2 par A4)</a> · <a href="visuel-carre.html">Image à partager</a></p>
 </body>
 </html>

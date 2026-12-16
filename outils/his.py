@@ -21,7 +21,10 @@ from pathlib import Path
 import yaml
 
 RACINE = Path(__file__).resolve().parent.parent
-FICHIER = RACINE / "contenu" / "his" / "his.yaml"
+FICHIER = Path(os.environ.get("SITE_S1") or RACINE) / "contenu" / "his" / "his.yaml"
+
+# Plus ancienne version de Code.gs qui comprend les envois ci-dessous : à changer si leur format change.
+VERSION_MINIMALE = "2026-10-25.6"
 
 
 def appeler(url, cle, his, rappel):
@@ -61,7 +64,10 @@ def main():
     if not FICHIER.exists():
         return
     attendue, deployee = version_attendue(), version_deployee(url)
-    if deployee != attendue:
+    # Chez une autre section, un script un peu plus ancien convient encore : on prévient sans bloquer ses HIS.
+    if deployee != attendue and os.environ.get("SITE_S1") and re.match(r"20\d\d-", deployee) and deployee >= VERSION_MINIMALE:
+        print(f"Une version plus récente du script Google existe : « {attendue} » (la vôtre : « {deployee} »).")
+    elif deployee != attendue:
         sys.exit(f"Le script Google n'est pas à jour : version déployée « {deployee} », "
                  f"attendue « {attendue} ». Copiez outils/liste_diffusion/Code.gs dans Apps Script, puis "
                  "Déployer → Gérer les déploiements → Nouvelle version.")

@@ -19,6 +19,10 @@ a_la_une:
 maj_signalee_jours: 30
 
 
+# Nom affiché sur l'affiche, les cartes et les étiquettes.
+college: "Collège Joséphine Baker"
+pdf_visuels: true   # PDF et PNG prêts à imprimer dans static/visuels/ (outils/visuels.py)
+
 contact:
   # Laisser vide ce qui ne doit pas apparaître en ligne.
   correspondant: ""     # ex. "Prénom N. (anglais), Prénom N. (SVT)"

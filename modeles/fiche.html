@@ -24,6 +24,12 @@
     <ul>{% for l in fiche.en_bref %}<li>{{ l|fmt }}</li>{% endfor %}</ul>
   </section>
 
+  {% if fiche.local and fiche.local.encadre %}
+  <section class="bloc bloc-local">
+    <h2>Dans notre collège</h2>
+    <p>{{ fiche.local.encadre|fmt }}</p>
+  </section>
+  {% endif %}
   {% if fiche.textes %}
   <section class="bloc">
     <h2>Ce que disent les textes</h2>
@@ -53,7 +59,7 @@
   {% endif %}
 
   <p class="source">Source :
-    {% for s in fiche.sources %}{% set d = config.sources[s.doc] %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titre }}</a> ({{ d.detail }}){% if s.pages %}, p. {{ s.pages }}{% endif %}{% if s.ref %}, {{ s.ref }}{% endif %}{% if not loop.last %} ; {% endif %}{% endfor %}.
+    {% for s in fiche.sources %}{% set d = config.sources[s.doc] %}{% if d.url %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titre }}</a> ({{ d.detail }}){% else %}{{ d.titre }}{% endif %}{% if s.pages %}, p. {{ s.pages }}{% endif %}{% if s.ref %}, {{ s.ref }}{% endif %}{% if not loop.last %} ; {% endif %}{% endfor %}.{% if fiche.local %} Fiche commune adaptée par la section du {{ config.college|replace("Collège", "collège", 1) }}.{% endif %}
   </p>
 
   {% if config.esprit %}<p class="esprit">{{ config.esprit|fmt }}</p>{% endif %}

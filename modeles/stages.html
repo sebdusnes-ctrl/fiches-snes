@@ -11,7 +11,7 @@
     <a class="bouton-ecrire" href="{{ stages.inscription }}" target="_blank" rel="noopener">S’inscrire (adhérent·e ou non)</a>
     <a href="{{ stages.source }}" target="_blank" rel="noopener">Page du SNES-FSU Lille</a>
     <a href="https://fsu59.fr/spip.php?rubrique13" target="_blank" rel="noopener">Stages de la FSU</a>
-    <a href="inscription.html">Être prévenu·e par courriel</a>
+    {% if config.inscription_ouverte %}<a href="inscription.html">Être prévenu·e par courriel</a>{% endif %}
   </p>
   <p class="stages-maj">Vérifié le {{ stages.verifie_le_fr }} sur le <a href="{{ stages.inscription }}" target="_blank" rel="noopener">tableau d’inscription du SNES-FSU</a>, la page du SNES-FSU Lille et celle des stages de la FSU Nord. Disponibilités calculées le {{ aujourdhui_fr }}.</p>
 

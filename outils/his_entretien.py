@@ -8,12 +8,13 @@ Usage : python outils/his_entretien.py
 Ne réécrit le fichier que s'il y a quelque chose à changer. Lancé par les workflows GitHub.
 """
 import datetime as dt
+import os
 from pathlib import Path
 
 import yaml
 
 RACINE = Path(__file__).resolve().parent.parent
-FICHIER = RACINE / "contenu" / "his" / "his.yaml"
+FICHIER = Path(os.environ.get("SITE_S1") or RACINE) / "contenu" / "his" / "his.yaml"
 
 
 def jour(valeur):

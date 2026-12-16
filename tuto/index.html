@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Le site de votre section SNES-FSU : tutoriel</title>
+<style>
+:root{--bleu:#3067b7;--vert:#32b158;--fr:#ed0f4c;--or:#f78513;--gris:#55585e}
+*{box-sizing:border-box}
+body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#1d1d1f;max-width:820px;margin:0 auto;padding:24px 16px}
+h1{font-size:2em;line-height:1.15;margin:.2em 0}h2{margin:1.6em 0 .5em;color:var(--bleu)}h3{margin:0 0 .4em;font-size:1.15em}
+a{color:var(--bleu);overflow-wrap:anywhere}p{margin:.5em 0}ol,ul{padding-left:1.4em;margin:.4em 0}li{margin:.3em 0}
+.bande{display:flex;height:6px;margin:14px 0}.bande i{flex:1}.bande i:nth-child(1){background:var(--bleu)}.bande i:nth-child(2){background:var(--vert)}.bande i:nth-child(3){background:var(--fr)}.bande i:nth-child(4){background:var(--or)}
+.etape{border:1px solid #d5d8dd;border-left:6px solid var(--bleu);border-radius:10px;padding:14px 18px;margin:16px 0;break-inside:avoid}
+.etape .n{display:inline-block;min-width:1.8em;margin-right:.5em;text-align:center;border-radius:6px;background:var(--bleu);color:#fff}
+.voir,.sinon,.info{border-radius:8px;padding:8px 12px;margin:10px 0 0}
+.voir{background:#eaf7ee}.sinon{background:#fef3e8}.info{background:#eef3fb;break-inside:avoid}
+.ecran{border:1px solid #aab;border-radius:8px;background:#f6f7f9;margin:10px 0;padding:10px 12px;font-size:.9em;break-inside:avoid}
+.ecran small{display:block;color:var(--gris);margin-bottom:6px}
+.l{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.b{border:1px solid #b9bec7;border-radius:6px;background:#fff;padding:3px 10px}.b.ici{outline:3px solid var(--fr);outline-offset:2px;font-weight:600}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #d5d8dd;padding:7px 9px;text-align:left;vertical-align:top}tr{break-inside:avoid}th{background:#eef3fb}
+@media print{body{font-size:11pt;max-width:none;padding:0}.ecranseul{display:none}.partie{break-before:page}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<h1>Le site de votre section SNES-FSU</h1>
+<p>Tutoriel pour les S1 de collège de l’académie de Lille. Aucune connaissance en informatique n’est nécessaire : tout se fait dans un navigateur.</p>
+<div class="bande"><i></i><i></i><i></i><i></i></div>
+<p class="ecranseul"><a href="tuto-site-section.pdf">Version PDF à imprimer</a></p>
+
+<h2>Ce que vous allez obtenir</h2>
+<ul>
+<li>Un site au nom de votre collège, avec les fiches pratiques et le calendrier des stages. <strong>Ils se mettent à jour tout seuls chaque matin.</strong></li>
+<li>Un espace admin pour annoncer vos HIS, adapter une fiche à votre établissement ou écrire les vôtres.</li>
+<li>Une affiche, des cartes et des étiquettes avec votre QR code.</li>
+</ul>
+<p>Le site est gratuit et public : toute personne qui a l’adresse peut le lire, y compris la direction.</p>
+
+<h2>Avant de commencer</h2>
+<ul>
+<li>Un <strong>ordinateur</strong> (pas un téléphone), avec Chrome, Edge ou Firefox à jour.</li>
+<li>Une <strong>adresse électronique personnelle ou de la section</strong>, jamais votre adresse académique.</li>
+<li>L’<strong>accord des collègues</strong> dont le nom ou l’adresse figurera sur le site.</li>
+<li>Un endroit sûr pour vos mots de passe.</li>
+</ul>
+<div class="info">La <strong>partie 1</strong> suffit pour avoir un site complet. La <strong>partie 2</strong> (envoi de courriels) est facultative et plus longue : gardez-la pour un autre jour.<br>
+Les encadrés gris sont des <strong>schémas</strong>, pas des photos d’écran. Le bouton entouré en rouge est celui sur lequel cliquer. GitHub est en anglais : le mot exact à chercher est toujours indiqué.</div>
+
+<h2 class="partie">Partie 1 : mettre le site en ligne</h2>
+
+<div class="etape"><h3><span class="n">1</span>Créer un compte GitHub</h3>
+<p>GitHub est le service qui héberge le site.</p>
+<ol><li>Allez sur <a href="https://github.com/signup">github.com/signup</a>.</li>
+<li>Remplissez l’adresse, le mot de passe et le <strong>Username</strong>.</li>
+<li>Validez avec le code reçu par courriel.</li></ol>
+<div class="info"><strong>Choisissez bien le Username</strong> : il sera dans l’adresse du site, donc sur l’affiche. Préférez <em>snes-moulin</em> à votre nom.</div>
+<div class="voir"><strong>Vous devez voir</strong> la page d’accueil de GitHub, avec votre icône ronde en haut à droite.</div></div>
+
+<div class="etape"><h3><span class="n">2</span>Copier le site modèle</h3>
+<ol><li>Ouvrez <a href="https://github.com/sebdusnes-ctrl/site-s1-modele/generate">github.com/sebdusnes-ctrl/site-s1-modele/generate</a>.</li>
+<li>Sous <strong>Repository name</strong>, écrivez <strong>fiches-snes</strong>.</li>
+<li>Choisissez <strong>Public</strong> (en privé, le site gratuit ne fonctionne pas).</li>
+<li>Cliquez sur le bouton vert de création, en bas.</li></ol>
+<div class="ecran"><small>Create a new repository</small><div class="l">Owner <span class="b">snes-moulin</span> / Repository name <span class="b">fiches-snes</span></div><div class="l">Visibilité <span class="b ici">Public</span> <span class="b">Private</span></div><div class="l"><span class="b ici">Create repository</span></div></div>
+<div class="voir"><strong>Vous devez voir</strong> une liste de fichiers (contenu, docs, reglages.yaml…). C’est votre « dépôt ». <strong>Ajoutez cette page à vos favoris.</strong></div></div>
+
+<div class="etape"><h3><span class="n">3</span>Activer la mise en ligne</h3>
+<ol><li>Dans votre dépôt, cliquez sur l’onglet <strong>Settings</strong> (en haut).</li>
+<li>Dans la colonne de gauche, cliquez sur <strong>Pages</strong>.</li>
+<li>Sous <strong>Source</strong>, laissez <strong>Deploy from a branch</strong>.</li>
+<li>Sous <strong>Branch</strong>, remplacez <em>None</em> par <strong>main</strong>, puis <em>/ (root)</em> par <strong>/docs</strong>.</li>
+<li>Cliquez sur <strong>Save</strong>.</li></ol>
+<div class="ecran"><small>Settings → Pages</small><div class="l">Source <span class="b">Deploy from a branch</span></div><div class="l">Branch <span class="b ici">main</span> <span class="b ici">/docs</span> <span class="b ici">Save</span></div></div>
+<div class="sinon"><strong>Pas d’onglet Settings ?</strong> Vous n’êtes pas dans votre copie, ou vous n’êtes pas connecté·e. Votre Username doit apparaître en haut à gauche.</div></div>
+
+<div class="etape"><h3><span class="n">4</span>Construire le site une première fois</h3>
+<ol><li>Cliquez sur l’onglet <strong>Actions</strong>.</li>
+<li>Si un grand bouton vert vous demande d’activer les « workflows », cliquez dessus.</li>
+<li>Dans la colonne de gauche, cliquez sur <strong>Site</strong>.</li>
+<li>À droite, cliquez sur <strong>Run workflow</strong>, puis sur le bouton vert <strong>Run workflow</strong> qui s’ouvre dessous.</li>
+<li>Patientez quelques minutes et rechargez la page.</li></ol>
+<div class="ecran"><small>Actions → Site</small><div class="l"><span class="b ici">Site</span> … <span class="b ici">Run workflow</span></div></div>
+<div class="voir"><strong>Vous devez voir</strong> une pastille verte ✓. Votre site est alors à l’adresse<br><strong>https://VOTRE-USERNAME.github.io/fiches-snes/</strong></div>
+<div class="sinon"><strong>Page « 404 » ?</strong> Attendez dix minutes : la première mise en ligne est lente. Si rien ne change, reprenez l’étape 3.<br><strong>Pastille rouge ✗ ?</strong> Relancez une fois « Run workflow ». Si elle revient, voyez « En cas de problème ».</div></div>
+
+<div class="etape"><h3><span class="n">5</span>Créer la clé de votre espace admin</h3>
+<p>Cette clé (« token ») permet à l’espace admin d’écrire dans votre site.</p>
+<ol><li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new">github.com/settings/personal-access-tokens/new</a>.</li>
+<li><strong>Token name</strong> : écrivez <em>admin site</em>.</li>
+<li><strong>Expiration</strong> : choisissez la durée la plus longue proposée, un an au plus. Notez la date dans votre agenda.</li>
+<li><strong>Repository access</strong> : choisissez <strong>Only select repositories</strong>, puis <strong>fiches-snes</strong>.</li>
+<li><strong>Permissions</strong> : dans les permissions du dépôt (<em>Repositories</em>), ajoutez <strong>Contents</strong> et réglez-la sur <strong>Read and write</strong>.</li>
+<li>Cliquez sur <strong>Generate token</strong>, confirmez, puis <strong>copiez la clé</strong> : elle ne sera plus jamais affichée.</li></ol>
+<div class="ecran"><small>New fine-grained personal access token</small><div class="l">Repository access <span class="b ici">Only select repositories</span> <span class="b">fiches-snes</span></div><div class="l">Permissions → Contents <span class="b ici">Read and write</span></div><div class="l"><span class="b ici">Generate token</span></div></div>
+<div class="info"><strong>Cette clé est un mot de passe.</strong> Rangez-la en lieu sûr et ne l’envoyez à personne. Perdue ? Créez-en une autre et supprimez l’ancienne.</div></div>
+
+<div class="etape"><h3><span class="n">6</span>Donner son nom au site</h3>
+<ol><li>Sur votre site, tout en bas, cliquez sur <strong>Espace admin</strong>.</li>
+<li>Choisissez la connexion par <strong>jeton d’accès</strong> (<em>token</em>) et collez la clé.</li>
+<li>Ouvrez <strong>Réglages du site</strong> et remplissez : nom du collège (sans le mot « collège »), adresses électroniques, où vous trouver.</li>
+<li>Enregistrez (<strong>Save</strong> ou <strong>Enregistrer</strong>).</li></ol>
+<div class="voir"><strong>Au bout de quelques minutes</strong>, rechargez le site : le nom de votre collège est en haut.</div></div>
+
+<div class="etape"><h3><span class="n">7</span>Vérifier, puis afficher</h3>
+<ol><li>En bas du site, cliquez sur <strong>Contrôle du site</strong>. Les deux premières lignes doivent être cochées ✓.</li>
+<li>Sur la même page, ouvrez l’<strong>affiche A4</strong> et imprimez-la.</li>
+<li><strong>Flashez le QR code avec un téléphone avant d’en imprimer d’autres.</strong></li></ol>
+<div class="info">Une fois l’affiche posée, ne renommez plus ni votre compte GitHub ni le dépôt : les QR codes ne marcheraient plus.</div></div>
+
+<h2 class="partie">Au quotidien</h2>
+<p>Tout se fait dans l’<strong>Espace admin</strong>. Après chaque enregistrement, comptez quelques minutes avant de voir le résultat.</p>
+
+<div class="etape"><h3>Annoncer une HIS</h3>
+<p><strong>Heures d’information syndicale</strong> → ajoutez une HIS → date, début, lieu → enregistrez. Elle s’affiche en haut de l’accueil et disparaît après sa date. Pour l’annuler, choisissez l’état <strong>Annulée</strong> : ne la supprimez pas.</p></div>
+
+<div class="etape"><h3>Adapter une fiche à votre collège</h3>
+<p><strong>Adapter une fiche</strong> → ajoutez une adaptation → choisissez la fiche. Trois possibilités :</p>
+<ul><li><strong>Compléter</strong> : remplissez l’encadré « Dans notre collège ». C’est le plus simple et le plus sûr.</li>
+<li><strong>Remplacer un point</strong> : copiez ses dix premiers mots depuis la fiche, puis écrivez votre version. Si vous la laissez vide, le point est retiré.</li>
+<li><strong>Masquer</strong> la fiche entière.</li></ul>
+<div class="info">Le reste de la fiche continue de se mettre à jour. Si le point que vous avez remplacé change dans la fiche commune, vous êtes prévenu·e pour relire le vôtre. La fiche porte la mention « adaptée par la section ».</div>
+<div class="sinon"><strong>Avant de modifier un point de droit</strong>, demandez l’avis de la section académique : votre texte engage votre section.</div></div>
+
+<div class="etape"><h3>Écrire votre propre fiche</h3>
+<p><strong>Nos propres fiches</strong> → ajoutez une fiche. Elle apparaît dans le thème « Dans notre collège ». Vérifiez dans l’aperçu avant impression qu’elle tient sur une page.</p></div>
+
+<div class="etape"><h3>Si vous recevez un courriel de GitHub</h3>
+<ul><li><strong>« Site : points à relire »</strong> : le site est en ligne, mais un élément n’a pas pu être appliqué. Le message dit lequel.</li>
+<li><strong>« Run failed »</strong> : la mise à jour a échoué et le site reste dans son état précédent. Attendez le lendemain matin : elle est refaite toute seule.</li></ul></div>
+
+<h2>En cas de problème</h2>
+<table><tr><th>Ce qui se passe</th><th>Que faire</th></tr>
+<tr><td>Ma modification n’apparaît pas</td><td>Attendez cinq minutes et rechargez avec Ctrl + F5. Puis regardez « Contrôle du site ».</td></tr>
+<tr><td>L’espace admin refuse ma clé</td><td>Elle a expiré ou a été mal copiée. Refaites l’étape 5.</td></tr>
+<tr><td>L’espace admin refuse d’enregistrer</td><td>La clé n’a pas la permission <strong>Contents : Read and write</strong>, ou ne vise pas le bon dépôt. Refaites l’étape 5.</td></tr>
+<tr><td>« Run failed » plusieurs jours de suite</td><td>Prévenez la personne qui vous a transmis ce tutoriel, avec le nom de votre dépôt. Ne lui envoyez jamais votre clé.</td></tr>
+<tr><td>J’ai supprimé quelque chose par erreur</td><td>Rien n’est perdu : GitHub garde toutes les versions de vos fichiers.</td></tr>
+<tr><td>Je passe la main à un·e collègue</td><td>Transmettez le compte GitHub de la section, puis changez le mot de passe et la clé.</td></tr></table>
+
+<h2 class="partie">Partie 2, facultative : envoyer des courriels</h2>
+<p>Les collègues s’inscrivent sur le site. Ils et elles reçoivent vos HIS et les nouveaux stages. Un compteur de visites s’affiche aussi en bas de l’accueil.</p>
+<div class="info"><strong>Vous devenez responsable d’une liste d’adresses.</strong> Utilisez un compte Google tenu par la section, ne partagez la feuille avec personne, et effacez toute personne qui le demande. La page d’inscription explique déjà aux collègues ce qui est conservé.</div>
+
+<div class="etape"><h3><span class="n">A</span>Créer la feuille et y coller le script</h3>
+<ol><li>La partie 1 doit être terminée, avec le nom du collège et une adresse électronique.</li>
+<li>Avec le compte Google de la section, créez une feuille sur <a href="https://sheets.new">sheets.new</a>. Nommez-la « Liste SNES ».</li>
+<li>Menu <strong>Extensions → Apps Script</strong>. Effacez les quelques lignes présentes.</li>
+<li>Dans un autre onglet, ouvrez votre dépôt GitHub, dossier <strong>liste_diffusion</strong>, fichier <strong>Code.gs</strong>. Copiez tout (icône de copie en haut à droite du texte) et collez dans Apps Script.</li>
+<li>Dans Apps Script, à côté de <strong>Fichiers</strong> : <strong>+ → HTML</strong>, et tapez le nom <strong>HIS</strong>. Effacez son contenu et collez celui de <strong>HIS.html</strong>.</li>
+<li>Enregistrez avec <strong>Ctrl + S</strong>.</li></ol></div>
+
+<div class="etape"><h3><span class="n">B</span>Installer et récupérer la clé secrète</h3>
+<ol><li>Revenez à la feuille et rechargez-la : un menu <strong>SNES</strong> apparaît.</li>
+<li><strong>SNES → Installer (une seule fois)</strong>, puis autorisez.</li>
+<li>Une fenêtre affiche la <strong>clé secrète</strong> : copiez-la en lieu sûr.</li></ol>
+<div class="sinon"><strong>« Google n’a pas validé cette application »</strong> : c’est normal, le script est le vôtre. Cliquez sur <strong>Paramètres avancés</strong>, puis <strong>Accéder au projet</strong>. Si aucune clé ne s’affiche ensuite, refaites « Installer ».</div></div>
+
+<div class="etape"><h3><span class="n">C</span>Mettre le script en service</h3>
+<ol><li>Dans Apps Script : <strong>Déployer → Nouveau déploiement</strong>, type <strong>Application Web</strong>.</li>
+<li><strong>Exécuter en tant que</strong> : Moi. <strong>Qui a accès</strong> : Tout le monde.</li>
+<li>Déployez, puis copiez l’adresse qui finit par <strong>/exec</strong>.</li></ol>
+<div class="info">« Tout le monde » concerne le formulaire d’inscription, pas votre feuille : la liste reste privée.</div></div>
+
+<div class="etape"><h3><span class="n">D</span>Relier le site : d’abord la clé, ensuite l’adresse</h3>
+<ol><li>Dans votre dépôt GitHub : <strong>Settings → Secrets and variables → Actions → New repository secret</strong>. <strong>Name</strong> : <strong>LISTE_CLE</strong>. <strong>Secret</strong> : la clé secrète. Validez.</li>
+<li>Dans l’espace admin du site : <strong>Réglages du site → Adresse de la liste de diffusion</strong>, collez l’adresse en <strong>/exec</strong>, enregistrez.</li></ol></div>
+
+<div class="etape"><h3><span class="n">E</span>Tester</h3>
+<ol><li>Au bout de quelques minutes, un bouton <strong>Recevoir les infos</strong> apparaît en haut du site. Inscrivez-vous et confirmez depuis le courriel reçu.</li>
+<li>Dans la feuille : <strong>SNES → Annoncer une HIS… → M’envoyer un test</strong>.</li>
+<li>Réimprimez l’affiche : elle porte maintenant un second QR code pour l’inscription.</li></ol>
+<div class="info">Ensuite, une HIS saisie dans l’espace admin est annoncée toute seule, avec un rappel deux jours avant. Un compte Gmail gratuit permet environ 100 envois par jour.</div></div>
+</body>
+</html>
