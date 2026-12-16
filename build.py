@@ -461,15 +461,20 @@ def config_admin(config, themes):
 
 def construire_admin(config, themes):
     (SORTIE / "admin").mkdir()
+    # Nom du site dans l'onglet et à la connexion : deux espaces admin se ressemblent sinon.
+    nom = config["college"]
+    if SITE and not S1.nom_college(config["reglages_s1"]):
+        nom = (S1.depot() or "à régler").split("/")[-1]
+    reglages = {"app_title": f"Espace admin · {nom}", **config_admin(config, themes)}
     (SORTIE / "admin" / "config.yml").write_text(
-        yaml.safe_dump(config_admin(config, themes), allow_unicode=True, sort_keys=False), encoding="utf-8")
+        yaml.safe_dump(reglages, allow_unicode=True, sort_keys=False), encoding="utf-8")
     (SORTIE / "admin" / "index.html").write_text(f"""<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Admin · {html.escape(config["titre_site"])}</title>
+<title>{html.escape(reglages["app_title"])}</title>
 </head>
 <body>
 <script src="https://unpkg.com/@sveltia/cms@{VERSION_CMS}/dist/sveltia-cms.js" integrity="{INTEGRITE_CMS}" crossorigin="anonymous"></script>

@@ -1,3 +1,4 @@
+app_title: Espace admin · Collège Joséphine Baker
 backend:
   name: github
   repo: sebdusnes-ctrl/fiches-snes

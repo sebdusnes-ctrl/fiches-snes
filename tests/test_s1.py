@@ -62,6 +62,7 @@ n = len(list((SITE / "docs/fiches").glob("*.html")))
 assert n == sum(len(yaml.safe_load(f.read_text(encoding="utf-8"))["fiches"]) for f in (RACINE / "contenu").glob("*.yaml"))
 admin = yaml.safe_load(page("admin/config.yml"))
 assert admin["backend"]["repo"] == "Section-Test/site-snes"
+assert admin["app_title"].startswith("Espace admin · ") and "Baker" not in admin["app_title"]
 for c in admin["collections"]:
     for f in c["files"]:
         assert (SITE / f["file"]).exists(), f["file"]
