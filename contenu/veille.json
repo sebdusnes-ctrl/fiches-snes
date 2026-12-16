@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-16 01:40",
+ "verifie_le": "2026-12-16 16:35",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -132,6 +132,7 @@
     "8042b0a16d",
     "89e8e637c6",
     "8e9bb039a7",
+    "97e5055451",
     "9a5d4b6105",
     "a0994566ba",
     "a16913c158",
@@ -140,7 +141,6 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
-    "e40118b50c",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
@@ -148,19 +148,19 @@
    "change_le": "2026-12-16",
    "changements": [
     "2026-12-16",
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Quand demander un temps partiel pour la rentrée 2027 ?",
-    "Froid dans mon établissement scolaire, que faire?"
+    "Comment bénéficier du forfait mobilités durables ?"
    ],
-   "retraits": 2,
+   "retraits": 1,
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
-   "instable": false
+   "nb_ajouts": 1,
+   "instable": true
   },
   "memo_tzr": {
    "titre": "Mémo TZR 2024-2025",
@@ -337,6 +337,7 @@
     "8042b0a16d",
     "89e8e637c6",
     "8e9bb039a7",
+    "97e5055451",
     "9a5d4b6105",
     "a0994566ba",
     "a16913c158",
@@ -345,7 +346,6 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
-    "e40118b50c",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
@@ -353,19 +353,19 @@
    "change_le": "2026-12-16",
    "changements": [
     "2026-12-16",
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Quand demander un temps partiel pour la rentrée 2027 ?",
-    "Froid dans mon établissement scolaire, que faire?"
+    "Comment bénéficier du forfait mobilités durables ?"
    ],
-   "retraits": 2,
+   "retraits": 1,
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
-   "instable": false
+   "nb_ajouts": 1,
+   "instable": true
   },
   "continuite": {
    "titre": "Une « continuité pédagogique » individualisée et permanente ?",
@@ -389,6 +389,7 @@
     "8042b0a16d",
     "89e8e637c6",
     "8e9bb039a7",
+    "97e5055451",
     "9a5d4b6105",
     "a0994566ba",
     "a16913c158",
@@ -397,7 +398,6 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
-    "e40118b50c",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
@@ -405,19 +405,19 @@
    "change_le": "2026-12-16",
    "changements": [
     "2026-12-16",
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Quand demander un temps partiel pour la rentrée 2027 ?",
-    "Froid dans mon établissement scolaire, que faire?"
+    "Comment bénéficier du forfait mobilités durables ?"
    ],
-   "retraits": 2,
+   "retraits": 1,
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
-   "instable": false
+   "nb_ajouts": 1,
+   "instable": true
   },
   "obeissance": {
    "titre": "Fonctionnaire et obéissance : quel lien ?",
@@ -441,6 +441,7 @@
     "8042b0a16d",
     "89e8e637c6",
     "8e9bb039a7",
+    "97e5055451",
     "9a5d4b6105",
     "a0994566ba",
     "a16913c158",
@@ -449,7 +450,6 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
-    "e40118b50c",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
@@ -457,19 +457,19 @@
    "change_le": "2026-12-16",
    "changements": [
     "2026-12-16",
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Quand demander un temps partiel pour la rentrée 2027 ?",
-    "Froid dans mon établissement scolaire, que faire?"
+    "Comment bénéficier du forfait mobilités durables ?"
    ],
-   "retraits": 2,
+   "retraits": 1,
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
-   "instable": false
+   "nb_ajouts": 1,
+   "instable": true
   },
   "s3_lille": {
    "titre": "Publications du SNES-FSU Lille",
@@ -575,7 +575,6 @@
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
    "instable": false
   },
   "aed": {
@@ -2189,23 +2188,28 @@
    "phrases": [
     "234f0bb3bd",
     "51505d5451",
-    "56ffefbfc6",
     "6491b0d807",
     "7ee7deda14",
     "a0994566ba",
     "a38dc039da",
     "bac2f40744",
+    "bcb0352849",
     "c8298f2145",
     "dd6fecf994",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
-   "ajouts": [],
-   "retraits": 0,
+   "change_le": "2026-12-16",
+   "changements": [
+    "2026-12-16"
+   ],
+   "ajouts": [
+    "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
+   ],
+   "retraits": 1,
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "snes_doc": {
@@ -2937,7 +2941,6 @@
    "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
    "instable": false
   }
  },
