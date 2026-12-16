@@ -55,6 +55,8 @@ assert "section-test.github.io/site-snes/" in page("affiche.html") and "à régl
 assert "Nom du collège" in page("controle.html") and "À faire" in page("controle.html")
 assert not (SITE / "docs/static/visuels").exists() and not (SITE / "liste_diffusion").exists()
 assert "Pas de liste" in s1("courriels")
+accueil = (SITE / "README.md").read_text(encoding="utf-8")
+assert "[Ouvrir le site](https://section-test.github.io/site-snes/)" in accueil and "github.io/site-snes/admin/)" in accueil
 assert not any("inscription.html" in page(p) for p in ("index.html", "stages.html", "affiche.html", "fiches/punitions.html"))
 n = len(list((SITE / "docs/fiches").glob("*.html")))
 assert n == sum(len(yaml.safe_load(f.read_text(encoding="utf-8"))["fiches"]) for f in (RACINE / "contenu").glob("*.yaml"))

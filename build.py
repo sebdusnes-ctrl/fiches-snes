@@ -570,6 +570,7 @@ def construire():
             racine="", lignes=S1.controles(config, config["alertes"]), fait_le=date_fr(aujourdhui, jour=False), **commun),
             encoding="utf-8")
         S1.script_google(config, RACINE, SITE)
+        S1.accueil_depot(config, SITE)
 
     print(f"{commun['nb_fiches']} fiches, {len(themes)} thèmes → {SORTIE}"
           + (f" ; {len(stages['liste'])} stages" if stages else ""))

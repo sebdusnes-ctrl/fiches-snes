@@ -341,3 +341,28 @@ def script_google(config, racine, site):
     (cible / "Code.gs").write_text(code, encoding="utf-8")
     (cible / "HIS.html").write_text((source / "HIS.html").read_text(encoding="utf-8"), encoding="utf-8")
     return True
+
+
+def accueil_depot(config, site):
+    """README.md du dépôt du S1 : sa page d'accueil sur GitHub, avec les liens cliquables vers le site."""
+    url = config["url_site"]
+    if not url:
+        return
+    titre = config["college"] if nom_college(config["reglages_s1"]) else "votre collège"
+    (site / "README.md").write_text(f"""# Le site de la section SNES-FSU : {titre}
+
+## [Ouvrir le site]({url})
+
+| | |
+|---|---|
+| **[Espace admin]({url}admin/)** | Réglages, HIS, adaptation des fiches |
+| **[Contrôle du site]({url}controle.html)** | Ce qui est en place, ce qui reste à faire |
+| **[Affiche avec le QR code]({url}affiche.html)** | À imprimer |
+| **[Tutoriel]({config["url_commun"]}tuto-s1/)** | Installation, usage au quotidien, dépannage |
+
+Adresse à donner aux collègues : {url}
+
+Cette page et le dossier `docs` sont refaits à chaque construction : ne les modifiez pas, tout se règle dans l'espace admin.
+Les fiches communes, les stages et le programme viennent du dépôt
+[fiches-snes](https://github.com/sebdusnes-ctrl/fiches-snes) de la section du collège Joséphine Baker.
+""", encoding="utf-8")
