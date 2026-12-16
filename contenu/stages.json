@@ -1,7 +1,7 @@
 {
  "source": "https://lille.snes.edu/Stages-SNES-FSU-2026-2027.html",
  "inscription": "https://adherent.snes.edu/Public/indexStages.php?Aca=15",
- "verifie_le": "2026-12-14 22:26",
+ "verifie_le": "2026-12-16 01:39",
  "stages": [
   {
    "id": "stage-aesh-n2",
@@ -24,14 +24,14 @@
    "date": "2027-01-19",
    "date_initiale": null,
    "horaires": "9h-16h30",
-   "lieu": "LENS · Lieu à confirmer",
+   "lieu": "LENS · Lycée Condorcet",
    "lieu_barre": "",
    "reporte": false,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_lycee-5.pdf",
    "cloture": "2027-01-14",
    "inscriptions_closes": false,
    "sans_autorisation": false,
-   "modifie_le": "2026-12-03"
+   "modifie_le": "2026-12-16"
   },
   {
    "id": "stage-trmd-college-62",
@@ -39,14 +39,14 @@
    "date": "2027-01-21",
    "date_initiale": null,
    "horaires": "9h-17h30",
-   "lieu": "LENS · Lieu à confirmer",
+   "lieu": "GRENAY · Collège Langevin Wallon",
    "lieu_barre": "",
    "reporte": false,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_62-2.pdf",
    "cloture": "2027-01-17",
    "inscriptions_closes": false,
    "sans_autorisation": false,
-   "modifie_le": "2026-11-29"
+   "modifie_le": "2026-12-16"
   },
   {
    "id": "stage-trmd-college-lycee-cote-d-opale",
@@ -54,14 +54,14 @@
    "date": "2027-01-22",
    "date_initiale": null,
    "horaires": "9h-16h30",
-   "lieu": "MONTREUIL",
+   "lieu": "MONTREUIL/MER · Lycée Eugène Woillez",
    "lieu_barre": "",
    "reporte": false,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_lyc_montreuil.pdf",
    "cloture": "2027-01-18",
    "inscriptions_closes": false,
    "sans_autorisation": false,
-   "modifie_le": "2026-12-10"
+   "modifie_le": "2026-12-16"
   },
   {
    "id": "stage-dhg-trmd-colleges-59",
@@ -91,6 +91,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "LILLE · Siège du SNES · +VISIO",
    "modifie_le": null
   },
   {
@@ -102,7 +103,7 @@
    "lieu": "ECUIRES · Collège du Bras d'Or",
    "lieu_barre": "",
    "reporte": false,
-   "programme": "https://lille.snes.edu/IMG/pdf/stage_droits_syndicaux_ca.pdf",
+   "programme": null,
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
@@ -166,6 +167,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "LILLE · Siège du SNES",
    "modifie_le": null
   },
   {
@@ -181,6 +183,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "ARRAS · DUNKERQUE · VALENCIENNES",
    "modifie_le": null
   },
   {
@@ -196,6 +199,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "ARRAS · DUNKERQUE · VALENCIENNES",
    "modifie_le": null
   },
   {
@@ -211,6 +215,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "ARRAS · DUNKERQUE · VALENCIENNES",
    "modifie_le": null
   },
   {
@@ -226,6 +231,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "LILLE · Siège du SNES · +VISIO",
    "modifie_le": null
   },
   {
@@ -256,6 +262,7 @@
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
+   "lieu_autre": "LILLE · Siège du SNES · +VISIO",
    "modifie_le": null
   },
   {
@@ -294,14 +301,14 @@
    "date": "2026-12-03",
    "date_initiale": null,
    "horaires": "9h-16h30",
-   "lieu": "LILLE · Lieu à définir",
+   "lieu": "LILLE · Lycée Montebello",
    "lieu_barre": "",
    "reporte": true,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_preparer_sa_retraite.pdf",
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
-   "modifie_le": null
+   "modifie_le": "2026-12-16"
   },
   {
    "id": "stage-college",
@@ -309,14 +316,14 @@
    "date": "2026-12-18",
    "date_initiale": null,
    "horaires": "9h-17h",
-   "lieu": "LENS · Lieu à définir",
+   "lieu": "NOEUX-LES-MINES · Lycée d’Artois",
    "lieu_barre": "",
    "reporte": false,
-   "programme": "https://lille.snes.edu/IMG/pdf/stage_lycee_vg_vt.pdf",
+   "programme": "https://lille.snes.edu/IMG/pdf/stage_college-6.pdf",
    "cloture": null,
    "inscriptions_closes": true,
    "sans_autorisation": false,
-   "modifie_le": null
+   "modifie_le": "2026-12-16"
   },
   {
    "id": "stage-lycee-voie-generale-et-technologique",
@@ -375,6 +382,41 @@
   }
  ],
  "journal": [
+  {
+   "jour": "2026-12-16",
+   "id": "stage-trmd-lycee",
+   "type": "lieu",
+   "stage": "Stage TRMD Lycée",
+   "changement": "lieu : LENS · Lieu à confirmer → LENS · Lycée Condorcet"
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "stage-trmd-college-62",
+   "type": "lieu",
+   "stage": "STAGE TRMD COLLÈGE 62",
+   "changement": "lieu : LENS · Lieu à confirmer → GRENAY · Collège Langevin Wallon"
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "stage-trmd-college-lycee-cote-d-opale",
+   "type": "lieu",
+   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "changement": "lieu : MONTREUIL → MONTREUIL/MER · Lycée Eugène Woillez"
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "stage-preparer-sa-retraite",
+   "type": "lieu",
+   "stage": "Stage Préparer sa retraite",
+   "changement": "lieu : LILLE · Lieu à définir → LILLE · Lycée Montebello"
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "stage-college",
+   "type": "lieu",
+   "stage": "Stage collège",
+   "changement": "lieu : LENS · Lieu à définir → NOEUX-LES-MINES · Lycée d’Artois"
+  },
   {
    "jour": "2026-12-14",
    "id": "stage-dhg-trmd-colleges-59",

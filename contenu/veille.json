@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-14 22:26",
+ "verifie_le": "2026-12-16 01:40",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -125,9 +125,9 @@
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
+    "363b6b7209",
     "42d6a4b6ba",
     "623177c4a4",
-    "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
     "89e8e637c6",
@@ -140,24 +140,26 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "e40118b50c",
     "e79cc2535e",
-    "eae7031334",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-14",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Refus du ministre de reporter le Conseil supérieur de l’Éducation du 10 novembre, jour de mobilisation dans l’Éducation"
+    "Quand demander un temps partiel pour la rentrée 2027 ?",
+    "Froid dans mon établissement scolaire, que faire?"
    ],
-   "retraits": 1,
-   "verifie_le": "2026-12-14",
+   "retraits": 2,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
+   "nb_ajouts": 2,
    "instable": false
   },
   "memo_tzr": {
@@ -191,7 +193,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -296,7 +298,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -328,9 +330,9 @@
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
+    "363b6b7209",
     "42d6a4b6ba",
     "623177c4a4",
-    "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
     "89e8e637c6",
@@ -343,24 +345,26 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "e40118b50c",
     "e79cc2535e",
-    "eae7031334",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-14",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Refus du ministre de reporter le Conseil supérieur de l’Éducation du 10 novembre, jour de mobilisation dans l’Éducation"
+    "Quand demander un temps partiel pour la rentrée 2027 ?",
+    "Froid dans mon établissement scolaire, que faire?"
    ],
-   "retraits": 1,
-   "verifie_le": "2026-12-14",
+   "retraits": 2,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
+   "nb_ajouts": 2,
    "instable": false
   },
   "continuite": {
@@ -378,9 +382,9 @@
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
+    "363b6b7209",
     "42d6a4b6ba",
     "623177c4a4",
-    "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
     "89e8e637c6",
@@ -393,24 +397,26 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "e40118b50c",
     "e79cc2535e",
-    "eae7031334",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-14",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Refus du ministre de reporter le Conseil supérieur de l’Éducation du 10 novembre, jour de mobilisation dans l’Éducation"
+    "Quand demander un temps partiel pour la rentrée 2027 ?",
+    "Froid dans mon établissement scolaire, que faire?"
    ],
-   "retraits": 1,
-   "verifie_le": "2026-12-14",
+   "retraits": 2,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
+   "nb_ajouts": 2,
    "instable": false
   },
   "obeissance": {
@@ -428,9 +434,9 @@
     "0ec148374b",
     "22a052fca1",
     "29540ed328",
+    "363b6b7209",
     "42d6a4b6ba",
     "623177c4a4",
-    "7642731f6a",
     "7b907dffa2",
     "8042b0a16d",
     "89e8e637c6",
@@ -443,24 +449,26 @@
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "e40118b50c",
     "e79cc2535e",
-    "eae7031334",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-14",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-14",
     "2026-12-13"
    ],
    "ajouts": [
-    "Refus du ministre de reporter le Conseil supérieur de l’Éducation du 10 novembre, jour de mobilisation dans l’Éducation"
+    "Quand demander un temps partiel pour la rentrée 2027 ?",
+    "Froid dans mon établissement scolaire, que faire?"
    ],
-   "retraits": 1,
-   "verifie_le": "2026-12-14",
+   "retraits": 2,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
+   "nb_ajouts": 2,
    "instable": false
   },
   "s3_lille": {
@@ -505,6 +513,8 @@
     "1483e00665",
     "19b6cd4b6f",
     "1b7f794317",
+    "1cbe68f78d",
+    "1f449fbbe7",
     "226cfd9e45",
     "24ead14c29",
     "296cfa987f",
@@ -552,18 +562,20 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-13",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Il a fallu bien souvent faire preuve de détermination et d’obstination pour (…)",
-    "À l’issue de ces élections professionnelles, le SNES, avec la FSU, sort (…)"
+    "Le rectorat de Lille s’est adressé aux agents pour leur signaler qu’une « (…)",
+    "Le statut d’élève fonctionnaire en master M2E (master de l’Enseignement et (…)"
    ],
-   "retraits": 3,
-   "verifie_le": "2026-12-14",
+   "retraits": 0,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 2,
    "instable": false
   },
   "aed": {
@@ -643,10 +655,9 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
    "instable": false
   },
   "aesh": {
@@ -735,10 +746,9 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 2,
    "instable": false
   },
   "decret_ors": {
@@ -1414,7 +1424,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1534,7 +1544,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1571,7 +1581,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1593,7 +1603,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1666,7 +1676,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1693,7 +1703,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1833,7 +1843,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1953,7 +1963,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1979,7 +1989,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2028,7 +2038,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2055,7 +2065,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2111,7 +2121,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2132,7 +2142,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2162,7 +2172,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2193,7 +2203,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2220,7 +2230,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2254,7 +2264,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2285,7 +2295,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2312,7 +2322,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2342,7 +2352,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2433,7 +2443,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2637,10 +2647,9 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 0,
    "instable": false
   },
   "code_education": {
@@ -2823,7 +2832,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-14",
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2866,6 +2875,8 @@
     "1483e00665",
     "19b6cd4b6f",
     "1b7f794317",
+    "1cbe68f78d",
+    "1f449fbbe7",
     "226cfd9e45",
     "24ead14c29",
     "296cfa987f",
@@ -2913,22 +2924,32 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-13",
+   "change_le": "2026-12-16",
    "changements": [
+    "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Il a fallu bien souvent faire preuve de détermination et d’obstination pour (…)",
-    "À l’issue de ces élections professionnelles, le SNES, avec la FSU, sort (…)"
+    "Le rectorat de Lille s’est adressé aux agents pour leur signaler qu’une « (…)",
+    "Le statut d’élève fonctionnaire en master M2E (master de l’Enseignement et (…)"
    ],
-   "retraits": 3,
-   "verifie_le": "2026-12-14",
+   "retraits": 0,
+   "verifie_le": "2026-12-16",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 2,
    "instable": false
   }
  },
  "articles": [
+  {
+   "url": "https://lille.snes.edu/Double-authentification-voeu-au-CA-du-college-de-St-Pol-sur-Ternoise.html",
+   "titre": "Double authentification : voeu au CA du collège de St Pol sur Ternoise",
+   "resume": "Le rectorat de Lille s'est adressé aux agents pour leur signaler qu'une « authentification multifacteurs » (MFA) sera activée à compter du 5 janvier 2027 et deviendra obligatoire le 27 janvier 2027 pour accéder à l'ENT Il est prévu la délivrance d'un",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-16",
+   "fiches": []
+  },
   {
    "url": "https://lille.snes.edu/Elections-professionnelles-Le-SNES-et-la-FSU-toujours-premiers-encore-plus.html",
    "titre": "Élections professionnelles : Le SNES et la FSU toujours premiers, encore plus forts !",
@@ -3211,5 +3232,63 @@
    ]
   }
  ],
- "anciennes": []
+ "anciennes": [],
+ "stages": [
+  {
+   "cle": "stage-trmd-lycee:2026-12-16:lieu",
+   "stage": "Stage TRMD Lycée",
+   "date": "2027-01-19",
+   "quoi": "lieu : LENS · Lieu à confirmer → LENS · Lycée Condorcet",
+   "jour": "2026-12-16"
+  },
+  {
+   "cle": "stage-trmd-college-62:2026-12-16:lieu",
+   "stage": "STAGE TRMD COLLÈGE 62",
+   "date": "2027-01-21",
+   "quoi": "lieu : LENS · Lieu à confirmer → GRENAY · Collège Langevin Wallon",
+   "jour": "2026-12-16"
+  },
+  {
+   "cle": "stage-trmd-college-lycee-cote-d-opale:2026-12-16:lieu",
+   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "date": "2027-01-22",
+   "quoi": "lieu : MONTREUIL → MONTREUIL/MER · Lycée Eugène Woillez",
+   "jour": "2026-12-16"
+  },
+  {
+   "cle": "stage-college:2026-12-16:lieu",
+   "stage": "Stage collège",
+   "date": "2026-12-18",
+   "quoi": "lieu : LENS · Lieu à définir → NOEUX-LES-MINES · Lycée d’Artois",
+   "jour": "2026-12-16"
+  },
+  {
+   "cle": "stage-dhg-trmd-colleges-59:2026-12-14:lieu",
+   "stage": "Stage DHG / TRMD collèges 59",
+   "date": "2027-01-25",
+   "quoi": "lieu : LILLE · Lieu à confirmer → RONCHIN · Collège Anatole Francer",
+   "jour": "2026-12-14"
+  },
+  {
+   "cle": "stage-trmd-college-lycee-cote-d-opale:2026-12-10:nouveau",
+   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "date": "2027-01-22",
+   "quoi": "nouveau stage publié",
+   "jour": "2026-12-10"
+  },
+  {
+   "cle": "stage-trmd-lycee:2026-12-03:nouveau",
+   "stage": "Stage TRMD Lycée",
+   "date": "2027-01-19",
+   "quoi": "nouveau stage publié",
+   "jour": "2026-12-03"
+  },
+  {
+   "cle": "stage-dhg-trmd-colleges-59:2026-12-03:nouveau",
+   "stage": "Stage DHG / TRMD collèges 59",
+   "date": "2027-01-25",
+   "quoi": "nouveau stage publié",
+   "jour": "2026-12-03"
+  }
+ ]
 }
