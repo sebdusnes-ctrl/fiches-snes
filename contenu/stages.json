@@ -1,7 +1,7 @@
 {
  "source": "https://lille.snes.edu/Stages-SNES-FSU-2026-2027.html",
  "inscription": "https://adherent.snes.edu/Public/indexStages.php?Aca=15",
- "verifie_le": "2026-12-16 16:34",
+ "verifie_le": "2026-12-17 12:11",
  "stages": [
   {
    "id": "stage-aesh-n2",
@@ -54,14 +54,14 @@
    "date": "2027-01-22",
    "date_initiale": null,
    "horaires": "9h-16h30",
-   "lieu": "MONTREUIL/MER · Lycée Eugène Woillez",
+   "lieu": "MONTREUIL · Lycée Eugène Woillez",
    "lieu_barre": "",
    "reporte": false,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_lyc_montreuil.pdf",
    "cloture": "2027-01-18",
    "inscriptions_closes": false,
    "sans_autorisation": false,
-   "modifie_le": "2026-12-16"
+   "modifie_le": "2026-12-17"
   },
   {
    "id": "stage-dhg-trmd-colleges-59",
@@ -69,14 +69,14 @@
    "date": "2027-01-25",
    "date_initiale": null,
    "horaires": "9h-16h30",
-   "lieu": "RONCHIN · Collège Anatole Francer",
+   "lieu": "RONCHIN · Collège Anatole France",
    "lieu_barre": "",
    "reporte": false,
    "programme": "https://lille.snes.edu/IMG/pdf/stage_trmd_clg_59-2.pdf",
    "cloture": "2027-01-21",
    "inscriptions_closes": false,
    "sans_autorisation": false,
-   "modifie_le": "2026-12-14"
+   "modifie_le": "2026-12-17"
   },
   {
    "id": "reunion-speciale-tzr",
@@ -382,6 +382,20 @@
   }
  ],
  "journal": [
+  {
+   "jour": "2026-12-17",
+   "id": "stage-trmd-college-lycee-cote-d-opale",
+   "type": "lieu",
+   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
+   "changement": "lieu : MONTREUIL/MER · Lycée Eugène Woillez → MONTREUIL · Lycée Eugène Woillez"
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "stage-dhg-trmd-colleges-59",
+   "type": "lieu",
+   "stage": "Stage DHG / TRMD collèges 59",
+   "changement": "lieu : RONCHIN · Collège Anatole Francer → RONCHIN · Collège Anatole France"
+  },
   {
    "jour": "2026-12-16",
    "id": "stage-trmd-lycee",
