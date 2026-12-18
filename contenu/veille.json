@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-17 12:12",
+ "verifie_le": "2026-12-18 11:44",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -124,30 +124,32 @@
     "096808a2db",
     "29540ed328",
     "363b6b7209",
+    "36fd9c7058",
     "42d6a4b6ba",
-    "5789eedae5",
-    "60b61666e1",
+    "5fee1610d1",
     "623177c4a4",
     "7b907dffa2",
     "8042b0a16d",
+    "853f70381d",
     "89e8e637c6",
     "8e9bb039a7",
+    "91bd139761",
     "97e5055451",
-    "9f9de43469",
     "a0994566ba",
+    "a9666a4932",
     "c271b4d080",
+    "c7823714a3",
     "c8298f2145",
-    "ca46c43840",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
     "e79cc2535e",
     "ed29950d23",
-    "ee3c4ff6e4",
-    "eec0cae95e"
+    "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-17",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
@@ -155,17 +157,18 @@
     "2026-12-13"
    ],
    "ajouts": [
-    "Actualités Évaluation, avancement et rémunération",
-    "Accès au corps des professeur·es agrégé·es par liste d’aptitude",
-    "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque.",
-    "Évaluation, avancement et rémunération",
-    "Le SNES-FSU agit pour que la classe exceptionnelle soit un débouché de carrière accessible à toutes et à tous."
+    "des sujets de référence du DNB au concours général",
+    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
+    "Actualités Déclarations dans les instances",
+    "Décret « conseil de discipline » :",
+    "pas une voix Pour au CSE du 17 décembre",
+    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
    ],
-   "retraits": 4,
-   "verifie_le": "2026-12-17",
+   "retraits": 5,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 5,
+   "nb_ajouts": 6,
    "instable": true
   },
   "memo_tzr": {
@@ -199,7 +202,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -304,7 +307,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -335,30 +338,32 @@
     "096808a2db",
     "29540ed328",
     "363b6b7209",
+    "36fd9c7058",
     "42d6a4b6ba",
-    "5789eedae5",
-    "60b61666e1",
+    "5fee1610d1",
     "623177c4a4",
     "7b907dffa2",
     "8042b0a16d",
+    "853f70381d",
     "89e8e637c6",
     "8e9bb039a7",
+    "91bd139761",
     "97e5055451",
-    "9f9de43469",
     "a0994566ba",
+    "a9666a4932",
     "c271b4d080",
+    "c7823714a3",
     "c8298f2145",
-    "ca46c43840",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
     "e79cc2535e",
     "ed29950d23",
-    "ee3c4ff6e4",
-    "eec0cae95e"
+    "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-17",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
@@ -366,17 +371,18 @@
     "2026-12-13"
    ],
    "ajouts": [
-    "Actualités Évaluation, avancement et rémunération",
-    "Accès au corps des professeur·es agrégé·es par liste d’aptitude",
-    "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque.",
-    "Évaluation, avancement et rémunération",
-    "Le SNES-FSU agit pour que la classe exceptionnelle soit un débouché de carrière accessible à toutes et à tous."
+    "des sujets de référence du DNB au concours général",
+    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
+    "Actualités Déclarations dans les instances",
+    "Décret « conseil de discipline » :",
+    "pas une voix Pour au CSE du 17 décembre",
+    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
    ],
-   "retraits": 4,
-   "verifie_le": "2026-12-17",
+   "retraits": 5,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 5,
+   "nb_ajouts": 6,
    "instable": true
   },
   "continuite": {
@@ -393,30 +399,32 @@
     "096808a2db",
     "29540ed328",
     "363b6b7209",
+    "36fd9c7058",
     "42d6a4b6ba",
-    "5789eedae5",
-    "60b61666e1",
+    "5fee1610d1",
     "623177c4a4",
     "7b907dffa2",
     "8042b0a16d",
+    "853f70381d",
     "89e8e637c6",
     "8e9bb039a7",
+    "91bd139761",
     "97e5055451",
-    "9f9de43469",
     "a0994566ba",
+    "a9666a4932",
     "c271b4d080",
+    "c7823714a3",
     "c8298f2145",
-    "ca46c43840",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
     "e79cc2535e",
     "ed29950d23",
-    "ee3c4ff6e4",
-    "eec0cae95e"
+    "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-17",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
@@ -424,17 +432,18 @@
     "2026-12-13"
    ],
    "ajouts": [
-    "Actualités Évaluation, avancement et rémunération",
-    "Accès au corps des professeur·es agrégé·es par liste d’aptitude",
-    "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque.",
-    "Évaluation, avancement et rémunération",
-    "Le SNES-FSU agit pour que la classe exceptionnelle soit un débouché de carrière accessible à toutes et à tous."
+    "des sujets de référence du DNB au concours général",
+    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
+    "Actualités Déclarations dans les instances",
+    "Décret « conseil de discipline » :",
+    "pas une voix Pour au CSE du 17 décembre",
+    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
    ],
-   "retraits": 4,
-   "verifie_le": "2026-12-17",
+   "retraits": 5,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 5,
+   "nb_ajouts": 6,
    "instable": true
   },
   "obeissance": {
@@ -451,30 +460,32 @@
     "096808a2db",
     "29540ed328",
     "363b6b7209",
+    "36fd9c7058",
     "42d6a4b6ba",
-    "5789eedae5",
-    "60b61666e1",
+    "5fee1610d1",
     "623177c4a4",
     "7b907dffa2",
     "8042b0a16d",
+    "853f70381d",
     "89e8e637c6",
     "8e9bb039a7",
+    "91bd139761",
     "97e5055451",
-    "9f9de43469",
     "a0994566ba",
+    "a9666a4932",
     "c271b4d080",
+    "c7823714a3",
     "c8298f2145",
-    "ca46c43840",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
     "e79cc2535e",
     "ed29950d23",
-    "ee3c4ff6e4",
-    "eec0cae95e"
+    "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-17",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
@@ -482,17 +493,18 @@
     "2026-12-13"
    ],
    "ajouts": [
-    "Actualités Évaluation, avancement et rémunération",
-    "Accès au corps des professeur·es agrégé·es par liste d’aptitude",
-    "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque.",
-    "Évaluation, avancement et rémunération",
-    "Le SNES-FSU agit pour que la classe exceptionnelle soit un débouché de carrière accessible à toutes et à tous."
+    "des sujets de référence du DNB au concours général",
+    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
+    "Actualités Déclarations dans les instances",
+    "Décret « conseil de discipline » :",
+    "pas une voix Pour au CSE du 17 décembre",
+    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
    ],
-   "retraits": 4,
-   "verifie_le": "2026-12-17",
+   "retraits": 5,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 5,
+   "nb_ajouts": 6,
    "instable": true
   },
   "s3_lille": {
@@ -538,7 +550,6 @@
     "19b6cd4b6f",
     "1b7f794317",
     "1cbe68f78d",
-    "1f449fbbe7",
     "226cfd9e45",
     "24ead14c29",
     "296cfa987f",
@@ -556,7 +567,6 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
-    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -576,6 +586,7 @@
     "cd56586f4e",
     "cf4d82a6de",
     "d5ed5b701b",
+    "e2d1b48d05",
     "e5537a97a7",
     "e5b6a44e3e",
     "e789b6ad14",
@@ -586,19 +597,20 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-16",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Le rectorat de Lille s’est adressé aux agents pour leur signaler qu’une « (…)",
-    "Le statut d’élève fonctionnaire en master M2E (master de l’Enseignement et (…)"
+    "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
    ],
-   "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "retraits": 2,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "aed": {
@@ -678,7 +690,7 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -769,7 +781,7 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1447,7 +1459,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1567,7 +1579,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1604,7 +1616,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1626,7 +1638,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1699,7 +1711,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1726,7 +1738,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1866,7 +1878,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1986,7 +1998,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2012,7 +2024,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2061,7 +2073,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2088,7 +2100,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2144,7 +2156,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2165,7 +2177,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2195,7 +2207,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2230,7 +2242,7 @@
     "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
    ],
    "retraits": 1,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2257,7 +2269,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2291,7 +2303,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2322,7 +2334,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2349,7 +2361,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2379,7 +2391,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2470,7 +2482,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2674,7 +2686,7 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2859,7 +2871,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2903,7 +2915,6 @@
     "19b6cd4b6f",
     "1b7f794317",
     "1cbe68f78d",
-    "1f449fbbe7",
     "226cfd9e45",
     "24ead14c29",
     "296cfa987f",
@@ -2921,7 +2932,6 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
-    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -2941,6 +2951,7 @@
     "cd56586f4e",
     "cf4d82a6de",
     "d5ed5b701b",
+    "e2d1b48d05",
     "e5537a97a7",
     "e5b6a44e3e",
     "e789b6ad14",
@@ -2951,23 +2962,86 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-16",
+   "change_le": "2026-12-18",
    "changements": [
+    "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Le rectorat de Lille s’est adressé aux agents pour leur signaler qu’une « (…)",
-    "Le statut d’élève fonctionnaire en master M2E (master de l’Enseignement et (…)"
+    "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
    ],
-   "retraits": 0,
-   "verifie_le": "2026-12-17",
+   "retraits": 2,
+   "verifie_le": "2026-12-18",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   }
  },
  "articles": [
+  {
+   "url": "https://www.snes.edu/article/physique-chimie-des-sujets-de-reference-du-dnb-au-concours-general/",
+   "titre": "Physique-Chimie : des sujets de référence du DNB au concours général",
+   "resume": "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du DNB, un sujet de référence a été mis en ligne. Il en va de même pour l’épreuve de sciences du concours général. The post Physique-Chimie : des",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-18",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/article/decret-conseil-de-discipline-pas-une-voix-pour-au-cse-du-17-decembre/",
+   "titre": "Décret « conseil de discipline » : pas une voix Pour au CSE du 17 décembre",
+   "resume": "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les droits des DASEN sur les procédures disciplinaires contre les élèves, avec 0 voix Pour, 56 voix Contre, 1 Abstention et 1 Refus de vote. Le",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-18",
+   "fiches": [
+    {
+     "id": "conseil-de-discipline",
+     "titre": "Commission éducative et conseil de discipline",
+     "score": 5
+    },
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement",
+     "score": 4
+    },
+    {
+     "id": "elections-professionnelles",
+     "titre": "Élections professionnelles : du 3 au 10 décembre 2026",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "url": "https://lille.snes.edu/Questionnaire-VSS-le-mandat-du-Snes-FSU.html",
+   "titre": "Questionnaire VSS : le mandat du Snes-FSU",
+   "resume": "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort de la jeune Lyhanna, a permis l‘inscription d'un projet de loi intégrale à l'agenda du Parlement (au Sénat actuellement). Cette Loi prévoit un entretien individuel avec chaqu",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-18",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/Greve-majoritaire-au-lycee-Baudelaire-de-Roubaix-communique-de-presse.html",
+   "titre": "Grève majoritaire au lycée Baudelaire de Roubaix : communiqué de presse",
+   "resume": "Contact presse SNES-FSU : 0607038416",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-18",
+   "fiches": []
+  },
+  {
+   "url": "https://lille.snes.edu/Defense-des-droits-et-des-libertes-fondamentales-des-lyceen-nes-rassemblement-a.html",
+   "titre": "Défense des droits et des libertés fondamentales des lycéen.nes : rassemblement à 18 ce jeudi 17 décembre.",
+   "resume": "Avec le soutien de la section Snes-FSU du lycée Fénelon, de la section académique et de la FSU Nord Rassemblement ce jeudi 17 décembre, à 18h devant le palais de justice, avenue du peuple belge à Lille Le SNES-FSU, le SNEP-FSU et le SNUEP-FSU sont pa",
+   "source": "SNES-FSU Lille",
+   "repere_le": "2026-12-18",
+   "fiches": [
+    {
+     "id": "budget-etablissement",
+     "titre": "Le budget de l’établissement",
+     "score": 3
+    }
+   ]
+  },
   {
    "url": "https://www.snes.edu/ma-carriere/carriere/acces-au-corps-des-agreges-par-liste-daptitude/",
    "titre": "Accès au corps des professeur·es agrégé·es par liste d’aptitude",
@@ -3375,20 +3449,6 @@
    "date": "2027-01-22",
    "quoi": "nouveau stage publié",
    "jour": "2026-12-10"
-  },
-  {
-   "cle": "stage-trmd-lycee:2026-12-03:nouveau",
-   "stage": "Stage TRMD Lycée",
-   "date": "2027-01-19",
-   "quoi": "nouveau stage publié",
-   "jour": "2026-12-03"
-  },
-  {
-   "cle": "stage-dhg-trmd-colleges-59:2026-12-03:nouveau",
-   "stage": "Stage DHG / TRMD collèges 59",
-   "date": "2027-01-25",
-   "quoi": "nouveau stage publié",
-   "jour": "2026-12-03"
   }
  ]
 }
