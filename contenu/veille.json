@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-18 11:44",
+ "verifie_le": "2026-12-19 11:15",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -121,54 +121,57 @@
    ],
    "phrases": [
     "05b513df36",
+    "05ce5a2c0f",
     "096808a2db",
+    "1b2837bbb7",
     "29540ed328",
     "363b6b7209",
     "36fd9c7058",
     "42d6a4b6ba",
-    "5fee1610d1",
-    "623177c4a4",
     "7b907dffa2",
-    "8042b0a16d",
-    "853f70381d",
+    "8674ee0d93",
     "89e8e637c6",
     "8e9bb039a7",
     "91bd139761",
     "97e5055451",
     "a0994566ba",
+    "a76358c012",
     "a9666a4932",
+    "b0d31d741b",
+    "b9049ef344",
     "c271b4d080",
     "c7823714a3",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "dcae27acef",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-19",
    "changements": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
-    "2026-12-14",
-    "2026-12-13"
+    "2026-12-14"
    ],
    "ajouts": [
-    "des sujets de référence du DNB au concours général",
-    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
-    "Actualités Déclarations dans les instances",
-    "Décret « conseil de discipline » :",
-    "pas une voix Pour au CSE du 17 décembre",
-    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
+    "En 2027, à l’offensive pour l’École, ses personnels et ses élèves !",
+    "Le mouvement social de l'automne a permis de faire bouger les lignes avec des premières réponses.",
+    "Plus personne ne peut ignorer l'état du service public d’Éducation.",
+    "Les élections professionnelles ont conforté la place du SNES et de la FSU.",
+    "Préparons donc une année 2027 offensive !",
+    "l’État doit revaloriser ses agent·es !"
    ],
-   "retraits": 5,
-   "verifie_le": "2026-12-18",
+   "retraits": 4,
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 6,
+   "nb_ajouts": 7,
    "instable": true
   },
   "memo_tzr": {
@@ -202,7 +205,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -307,7 +310,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -335,54 +338,57 @@
    ],
    "phrases": [
     "05b513df36",
+    "05ce5a2c0f",
     "096808a2db",
+    "1b2837bbb7",
     "29540ed328",
     "363b6b7209",
     "36fd9c7058",
     "42d6a4b6ba",
-    "5fee1610d1",
-    "623177c4a4",
     "7b907dffa2",
-    "8042b0a16d",
-    "853f70381d",
+    "8674ee0d93",
     "89e8e637c6",
     "8e9bb039a7",
     "91bd139761",
     "97e5055451",
     "a0994566ba",
+    "a76358c012",
     "a9666a4932",
+    "b0d31d741b",
+    "b9049ef344",
     "c271b4d080",
     "c7823714a3",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "dcae27acef",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-19",
    "changements": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
-    "2026-12-14",
-    "2026-12-13"
+    "2026-12-14"
    ],
    "ajouts": [
-    "des sujets de référence du DNB au concours général",
-    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
-    "Actualités Déclarations dans les instances",
-    "Décret « conseil de discipline » :",
-    "pas une voix Pour au CSE du 17 décembre",
-    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
+    "En 2027, à l’offensive pour l’École, ses personnels et ses élèves !",
+    "Le mouvement social de l'automne a permis de faire bouger les lignes avec des premières réponses.",
+    "Plus personne ne peut ignorer l'état du service public d’Éducation.",
+    "Les élections professionnelles ont conforté la place du SNES et de la FSU.",
+    "Préparons donc une année 2027 offensive !",
+    "l’État doit revaloriser ses agent·es !"
    ],
-   "retraits": 5,
-   "verifie_le": "2026-12-18",
+   "retraits": 4,
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 6,
+   "nb_ajouts": 7,
    "instable": true
   },
   "continuite": {
@@ -396,54 +402,57 @@
    ],
    "phrases": [
     "05b513df36",
+    "05ce5a2c0f",
     "096808a2db",
+    "1b2837bbb7",
     "29540ed328",
     "363b6b7209",
     "36fd9c7058",
     "42d6a4b6ba",
-    "5fee1610d1",
-    "623177c4a4",
     "7b907dffa2",
-    "8042b0a16d",
-    "853f70381d",
+    "8674ee0d93",
     "89e8e637c6",
     "8e9bb039a7",
     "91bd139761",
     "97e5055451",
     "a0994566ba",
+    "a76358c012",
     "a9666a4932",
+    "b0d31d741b",
+    "b9049ef344",
     "c271b4d080",
     "c7823714a3",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "dcae27acef",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-19",
    "changements": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
-    "2026-12-14",
-    "2026-12-13"
+    "2026-12-14"
    ],
    "ajouts": [
-    "des sujets de référence du DNB au concours général",
-    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
-    "Actualités Déclarations dans les instances",
-    "Décret « conseil de discipline » :",
-    "pas une voix Pour au CSE du 17 décembre",
-    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
+    "En 2027, à l’offensive pour l’École, ses personnels et ses élèves !",
+    "Le mouvement social de l'automne a permis de faire bouger les lignes avec des premières réponses.",
+    "Plus personne ne peut ignorer l'état du service public d’Éducation.",
+    "Les élections professionnelles ont conforté la place du SNES et de la FSU.",
+    "Préparons donc une année 2027 offensive !",
+    "l’État doit revaloriser ses agent·es !"
    ],
-   "retraits": 5,
-   "verifie_le": "2026-12-18",
+   "retraits": 4,
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 6,
+   "nb_ajouts": 7,
    "instable": true
   },
   "obeissance": {
@@ -457,54 +466,57 @@
    ],
    "phrases": [
     "05b513df36",
+    "05ce5a2c0f",
     "096808a2db",
+    "1b2837bbb7",
     "29540ed328",
     "363b6b7209",
     "36fd9c7058",
     "42d6a4b6ba",
-    "5fee1610d1",
-    "623177c4a4",
     "7b907dffa2",
-    "8042b0a16d",
-    "853f70381d",
+    "8674ee0d93",
     "89e8e637c6",
     "8e9bb039a7",
     "91bd139761",
     "97e5055451",
     "a0994566ba",
+    "a76358c012",
     "a9666a4932",
+    "b0d31d741b",
+    "b9049ef344",
     "c271b4d080",
     "c7823714a3",
     "c8298f2145",
     "cae12eeca6",
     "d626637131",
     "db8ee4bf8c",
+    "dcae27acef",
     "e79cc2535e",
     "ed29950d23",
     "ee3c4ff6e4"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-19",
    "changements": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-16",
-    "2026-12-14",
-    "2026-12-13"
+    "2026-12-14"
    ],
    "ajouts": [
-    "des sujets de référence du DNB au concours général",
-    "Suite à la volonté du ministre de réintroduire des points pour la maitrise de la langue dans les barèmes du…",
-    "Actualités Déclarations dans les instances",
-    "Décret « conseil de discipline » :",
-    "pas une voix Pour au CSE du 17 décembre",
-    "Le Conseil supérieur de l’Éducation du 17 décembre 26 a rejeté sans appel le projet de décret qui renforce les…"
+    "En 2027, à l’offensive pour l’École, ses personnels et ses élèves !",
+    "Le mouvement social de l'automne a permis de faire bouger les lignes avec des premières réponses.",
+    "Plus personne ne peut ignorer l'état du service public d’Éducation.",
+    "Les élections professionnelles ont conforté la place du SNES et de la FSU.",
+    "Préparons donc une année 2027 offensive !",
+    "l’État doit revaloriser ses agent·es !"
    ],
-   "retraits": 5,
-   "verifie_le": "2026-12-18",
+   "retraits": 4,
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 6,
+   "nb_ajouts": 7,
    "instable": true
   },
   "s3_lille": {
@@ -607,10 +619,9 @@
     "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
    ],
    "retraits": 2,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
    "instable": false
   },
   "aed": {
@@ -690,7 +701,7 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -781,7 +792,7 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1459,7 +1470,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1579,7 +1590,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1616,7 +1627,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1638,7 +1649,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1711,7 +1722,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1738,7 +1749,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1878,7 +1889,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1998,7 +2009,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2024,7 +2035,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2073,7 +2084,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2100,7 +2111,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2156,7 +2167,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2177,7 +2188,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2207,7 +2218,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2242,7 +2253,7 @@
     "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
    ],
    "retraits": 1,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2269,7 +2280,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2303,7 +2314,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2334,7 +2345,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2361,7 +2372,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2391,7 +2402,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2482,7 +2493,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2686,7 +2697,7 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2871,7 +2882,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2972,14 +2983,35 @@
     "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
    ],
    "retraits": 2,
-   "verifie_le": "2026-12-18",
+   "verifie_le": "2026-12-19",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
    "instable": false
   }
  },
  "articles": [
+  {
+   "url": "https://www.snes.edu/article/salaires-letat-doit-revaloriser-ses-agent-es/",
+   "titre": "Salaires : l’État doit revaloriser ses agent·es !",
+   "resume": "Le gouvernement a avancé au 1er décembre la revalorisation automatique du SMIC sous la pression du mouvement social, et ajouté un modeste « coup de pouce », le premier depuis 2012. Cela reste très insuffisant ! The post Salaires : l’État doit revalor",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-19",
+   "fiches": []
+  },
+  {
+   "url": "https://www.snes.edu/article/et-maintenant-en-2027-a-loffensive-pour-lecole-ses-personnels-et-ses-eleves/",
+   "titre": "Et maintenant ? En 2027, à l’offensive pour l’École, ses personnels et ses élèves !",
+   "resume": "Le mouvement social de l'automne a permis de faire bouger les lignes avec des premières réponses. Plus personne ne peut ignorer l'état du service public d’Éducation. Les élections professionnelles ont conforté la place du SNES et de la FSU. Préparons",
+   "source": "SNES-FSU",
+   "repere_le": "2026-12-19",
+   "fiches": [
+    {
+     "id": "continuite-pedagogique",
+     "titre": "Élève absent : faut-il tout mettre en ligne ?",
+     "score": 3
+    }
+   ]
+  },
   {
    "url": "https://www.snes.edu/article/physique-chimie-des-sujets-de-reference-du-dnb-au-concours-general/",
    "titre": "Physique-Chimie : des sujets de référence du DNB au concours général",
@@ -3427,13 +3459,6 @@
    "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
    "date": "2027-01-22",
    "quoi": "lieu : MONTREUIL → MONTREUIL/MER · Lycée Eugène Woillez",
-   "jour": "2026-12-16"
-  },
-  {
-   "cle": "stage-college:2026-12-16:lieu",
-   "stage": "Stage collège",
-   "date": "2026-12-18",
-   "quoi": "lieu : LENS · Lieu à définir → NOEUX-LES-MINES · Lycée d’Artois",
    "jour": "2026-12-16"
   },
   {
