@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-22 12:58",
+ "verifie_le": "2026-12-23 12:45",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -164,10 +164,9 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 3,
    "instable": true
   },
   "memo_tzr": {
@@ -201,7 +200,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -306,7 +305,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -377,10 +376,9 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 3,
    "instable": true
   },
   "continuite": {
@@ -437,10 +435,9 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 3,
    "instable": true
   },
   "obeissance": {
@@ -497,10 +494,9 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 3,
    "instable": true
   },
   "s3_lille": {
@@ -563,6 +559,7 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
+    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -593,19 +590,21 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-23",
    "changements": [
+    "2026-12-23",
     "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
+    "Qui peut en faire la demande ?"
    ],
-   "retraits": 2,
-   "verifie_le": "2026-12-22",
+   "retraits": 0,
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "aed": {
@@ -685,7 +684,7 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -776,7 +775,7 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1454,7 +1453,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1574,7 +1573,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1611,7 +1610,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1633,7 +1632,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1706,7 +1705,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1733,7 +1732,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1873,7 +1872,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1993,7 +1992,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2019,7 +2018,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2068,7 +2067,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2095,7 +2094,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2151,7 +2150,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2172,7 +2171,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2202,7 +2201,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2237,7 +2236,7 @@
     "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
    ],
    "retraits": 1,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2264,7 +2263,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2298,7 +2297,7 @@
    ],
    "ajouts": [],
    "retraits": 2,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2329,7 +2328,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2356,7 +2355,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2386,7 +2385,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2477,7 +2476,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2681,7 +2680,7 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2866,7 +2865,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-22",
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2927,6 +2926,7 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
+    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -2957,19 +2957,21 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-18",
+   "change_le": "2026-12-23",
    "changements": [
+    "2026-12-23",
     "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "La mobilisation contre les violences sexuelles en juin 2026 suite à la mort (…)"
+    "Qui peut en faire la demande ?"
    ],
-   "retraits": 2,
-   "verifie_le": "2026-12-22",
+   "retraits": 0,
+   "verifie_le": "2026-12-23",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   }
  },
