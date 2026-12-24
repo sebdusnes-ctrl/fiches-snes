@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-23 12:45",
+ "verifie_le": "2026-12-24 12:51",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -164,10 +164,10 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "instable": true
+   "instable": false
   },
   "memo_tzr": {
    "titre": "Mémo TZR 2024-2025",
@@ -200,7 +200,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -305,7 +305,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -376,10 +376,10 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "instable": true
+   "instable": false
   },
   "continuite": {
    "titre": "Une « continuité pédagogique » individualisée et permanente ?",
@@ -435,10 +435,10 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "instable": true
+   "instable": false
   },
   "obeissance": {
    "titre": "Fonctionnaire et obéissance : quel lien ?",
@@ -494,10 +494,10 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "instable": true
+   "instable": false
   },
   "s3_lille": {
    "titre": "Publications du SNES-FSU Lille",
@@ -601,10 +601,9 @@
     "Qui peut en faire la demande ?"
    ],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
    "instable": false
   },
   "aed": {
@@ -684,7 +683,7 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -775,7 +774,7 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1453,7 +1452,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1573,7 +1572,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1610,7 +1609,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1632,7 +1631,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1705,7 +1704,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1732,7 +1731,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1872,7 +1871,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1992,7 +1991,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2018,7 +2017,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2067,7 +2066,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2094,7 +2093,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2150,7 +2149,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2171,7 +2170,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2201,7 +2200,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2236,7 +2235,7 @@
     "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
    ],
    "retraits": 1,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2263,7 +2262,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2297,7 +2296,7 @@
    ],
    "ajouts": [],
    "retraits": 2,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2328,7 +2327,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2355,7 +2354,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2385,7 +2384,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2476,7 +2475,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2680,7 +2679,7 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2865,7 +2864,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2968,10 +2967,9 @@
     "Qui peut en faire la demande ?"
    ],
    "retraits": 0,
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-24",
    "statut": "ok",
    "detail": "",
-   "nb_ajouts": 1,
    "instable": false
   }
  },
