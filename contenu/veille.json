@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-24 12:51",
+ "verifie_le": "2026-12-25 12:44",
  "site": "https://sebdusnes-ctrl.github.io/fiches-snes/",
  "sources": {
   "abecedaire": {
@@ -164,7 +164,7 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -200,7 +200,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/publications/les-memos/memo-tzr-2024-2025-supplement-de-lus-n850/",
    "instable": false
@@ -305,7 +305,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -376,7 +376,7 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -435,7 +435,7 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -494,7 +494,7 @@
     "La liste d'aptitude pour devenir agrégé·e est une voie d'accès au corps sans concours qui reste étroite et opaque."
    ],
    "retraits": 4,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -541,6 +541,7 @@
     "1483e00665",
     "19b6cd4b6f",
     "1b7f794317",
+    "1c3072d869",
     "1cbe68f78d",
     "226cfd9e45",
     "24ead14c29",
@@ -559,7 +560,6 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
-    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -590,20 +590,22 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-23",
+   "change_le": "2026-12-25",
    "changements": [
+    "2026-12-25",
     "2026-12-23",
     "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Qui peut en faire la demande ?"
+    "[dernière minute] Les demandes de Forfait Mobilités Durables au titre de (…)"
    ],
-   "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "retraits": 1,
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   },
   "aed": {
@@ -683,7 +685,7 @@
     "Après la décision du Conseil d’État du 12 avril 2022, le SNES-FSU a accompagné des AED et AESH pour déposer des recours afin d’obtenir le versement rétroactif de ces indemnités depuis 2015."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -774,7 +776,7 @@
     "La direction de l’évaluation, de la prospective et de la performance (DEPP) vient de publier des données statistiques éclairantes sur les conditions d’exercice des accompagnantes et accompagnants d’élèves en situation de handicap (AESH)."
    ],
    "retraits": 3,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1452,7 +1454,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1572,7 +1574,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1609,7 +1611,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1631,7 +1633,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1704,7 +1706,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1715,7 +1717,6 @@
    "fiches": [],
    "phrases": [
     "2071394880",
-    "2276f5e6e7",
     "2a7e9ed2ff",
     "51505d5451",
     "7ee7deda14",
@@ -1727,13 +1728,16 @@
     "dd6fecf994",
     "ee3c4ff6e4"
    ],
-   "change_le": null,
-   "changements": [],
+   "change_le": "2026-12-25",
+   "changements": [
+    "2026-12-25"
+   ],
    "ajouts": [],
-   "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "retraits": 1,
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 0,
    "instable": false
   },
   "snes_decret_2026_705": {
@@ -1871,7 +1875,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -1991,7 +1995,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2017,7 +2021,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2066,7 +2070,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2093,7 +2097,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2149,7 +2153,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2170,7 +2174,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2200,7 +2204,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2235,7 +2239,7 @@
     "Suis-je obligé·e de m’inscrire au concours externe à bac+5 du CAPES, CAPET ou concours CPE si je dispose d’un master ou puis-je m’inscrire au « concours à bac+3 » ?"
    ],
    "retraits": 1,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2262,7 +2266,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2296,7 +2300,7 @@
    ],
    "ajouts": [],
    "retraits": 2,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2327,7 +2331,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2354,7 +2358,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2384,7 +2388,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2475,7 +2479,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "redirigée",
    "detail": "redirigée vers https://www.snes.edu/ma-carriere/obligations-reglementaires/heures-supplementaires-hsa-hse-exemptions-des-heures-supplementaires/",
    "instable": false
@@ -2679,7 +2683,7 @@
    ],
    "ajouts": [],
    "retraits": 3,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2864,7 +2868,7 @@
    "changements": [],
    "ajouts": [],
    "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
    "instable": false
@@ -2907,6 +2911,7 @@
     "1483e00665",
     "19b6cd4b6f",
     "1b7f794317",
+    "1c3072d869",
     "1cbe68f78d",
     "226cfd9e45",
     "24ead14c29",
@@ -2925,7 +2930,6 @@
     "676fc55cc2",
     "6a54d1bdd4",
     "6fd729dde8",
-    "71fd2d1797",
     "734c1b21c8",
     "7b720fa104",
     "816b9bad3c",
@@ -2956,20 +2960,22 @@
     "f94366b501",
     "fcecb336ed"
    ],
-   "change_le": "2026-12-23",
+   "change_le": "2026-12-25",
    "changements": [
+    "2026-12-25",
     "2026-12-23",
     "2026-12-18",
     "2026-12-16",
     "2026-12-13"
    ],
    "ajouts": [
-    "Qui peut en faire la demande ?"
+    "[dernière minute] Les demandes de Forfait Mobilités Durables au titre de (…)"
    ],
-   "retraits": 0,
-   "verifie_le": "2026-12-24",
+   "retraits": 1,
+   "verifie_le": "2026-12-25",
    "statut": "ok",
    "detail": "",
+   "nb_ajouts": 1,
    "instable": false
   }
  },
@@ -3451,13 +3457,6 @@
    "date": "2027-01-25",
    "quoi": "lieu : LILLE · Lieu à confirmer → RONCHIN · Collège Anatole Francer",
    "jour": "2026-12-14"
-  },
-  {
-   "cle": "stage-trmd-college-lycee-cote-d-opale:2026-12-10:nouveau",
-   "stage": "Stage TRMD Collège+Lycée (côte d'Opale)",
-   "date": "2027-01-22",
-   "quoi": "nouveau stage publié",
-   "jour": "2026-12-10"
   }
  ]
 }

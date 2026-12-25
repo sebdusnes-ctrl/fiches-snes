@@ -1,10 +1,1 @@
-his:
-  - id: "36d265ca-1fef-4aab-97ee-f7489a48e94d"
-    etat: "prevue"
-    date: "2026-11-24"
-    debut: "11h00"
-    fin: "12h00"
-    lieu: "Salle Polyvalente"
-    odj: "Actualité de notre établissement"
-    statuts: []
-    annoncer: true
+his: []
